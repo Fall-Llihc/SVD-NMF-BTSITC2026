@@ -26,9 +26,10 @@ Prediktor *baseline* (`BaselineOnly`) dipakai sebagai pembanding.
 | Metrik keadilan | Kesenjangan MAE ΔG, ΔA, ΔO; *Demographic Parity* (ΔDP, ambang rating 4); amplifikasi genre A(α) |
 | *Extreme Value Theory* | *Pickands Estimator* dan *Moment Estimator* pada eksposur Top-100 |
 | Inferensi | *Paired bootstrap* (B = 9.999), uji *t* terkoreksi Nadeau-Bengio, koreksi Holm, noninferioritas, *front* Pareto, korelasi Spearman parsial |
+| Ekuivalensi | Seluruh IK 95% Nadeau-Bengio selisih berada di dalam ±δ (setara dengan dua uji satu sisi/TOST pada taraf 2,5% per sisi); aturan diterapkan pada keluaran W5 |
 
 **Hasil utama** (rata-rata per *fold*, rincian di Bab 4 buku):
-- Tanpa masukan demografis, kesenjangan galat SVD dan NMF tidak berbeda signifikan. Pada kesenjangan gender pengguna lama, selisih SVD dikurangi NMF adalah −0,0002 (IK 95% [−0,0016; 0,0012]), dan tidak satu *fold* pun berbeda signifikan.
+- Tanpa masukan demografis, kesenjangan galat SVD dan NMF tidak berbeda signifikan. Kesenjangan gender pengguna lama ekuivalen: selisih SVD dikurangi NMF −0,0002, IK 95% Nadeau-Bengio [−0,0024; 0,0019], berada di dalam batas ±0,0035 (δ = 10% dari ΔG terkecil kedua model, 0,0349). Sumber: `recall/w5_verifikasi.py` (fungsi `x44`) dan `outputs/bab4_recall/05_verifikasi_bab4/`.
 - SVD lebih timpang pada ΔDP gender pengguna lama (+0,0057, p<sub>Holm</sub> = 0,014) dan ΔDP usia pengguna baru (+0,0403, p<sub>Holm</sub> = 0,002). Keduanya temuan sekunder.
 - Korelasi akurasi dan kesenjangan tidak signifikan setelah koreksi Holm (p<sub>Holm</sub> terkecil 0,144).
 - Kedua hipotesis penelitian tidak didukung.
