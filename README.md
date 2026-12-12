@@ -1,163 +1,202 @@
-# Opsi C v3.4: Bobot Demografi pada SVD dan NMF (MovieLens 1M)
+# Analisis Bias Demografis pada SVD dan NMF dalam Sistem Rekomendasi
 
-Kode eksperimen Tugas Akhir **"Analisis Bias Demografis pada SVD dan NMF dalam Sistem
-Rekomendasi Menggunakan Pendekatan Extreme Value Theory"**
-Arkhan Falih Fahrie Puspita (103052330051), S1 Sains Data, Telkom University.
+Kode dan bukti eksperimen untuk Tugas Akhir **"Analisis Bias Demografis pada SVD dan NMF dalam Sistem Rekomendasi Menggunakan Pendekatan *Extreme Value Theory*"** (Program Studi Sarjana Sains Data, Fakultas Informatika, Universitas Telkom, 2026). Repositori yang sama juga dipakai untuk paper BTS-I2C 2026.
 
-Versi 3.1 sampai 3.3 mengimplementasikan dokumen **Protokol Analisis Opsi C v3** beserta arahan
-pembimbing (30 Oktober 2026): validasi 5-fold dan kelompok pekerjaan sebagai atribut input
-ketiga. Semua aturan keputusan disimpan di `src/config.py` dan di JSON hasil.
-
-## Perubahan v3.4 (4 November 2026, analisis saja)
-
-Tidak ada pelatihan ulang: cache tetap `outputs/cache_v3.3/`. Cukup ganti kode, lalu jalankan
-notebook dengan `STAGE = "analysis"` (sekitar 5 sampai 10 menit).
-
-| Aspek | v3.3 | v3.4 | Landasan |
-|---|---|---|---|
-| Inferensi | Holm per fold, signifikan pada >= 4 dari 5 fold | ditambah bootstrap pengguna atas prediksi out-of-fold gabungan (satu matriks bobot untuk semua konfigurasi dan kedua jalur); status klaim robust / gabungan saja / per fold saja | Tsamardinos dkk. (2018), BBC-CV |
-| Skala gap | gap absolut | ditambah gap relatif (gap / MAE): F3b-relatif, F8-relatif | perbandingan antar prediktor dengan MAE berbeda |
-| EVT | kesesuaian Pickands vs Moment pada k yang sama | ditambah kedalaman data yang sama (Moment k' = 4k), uji plateau, saturasi eksposur, putusan robust/tidak | Embrechts dkk. (1997); de Haan & Ferreira (2006) |
-| Tuning | penanda batas grid | ditambah selisih MAE validasi terbaik vs terbaik kedua dan rentang gap lintas k | |
-
-Pilihan inferensi utama ada di `src/config.py`: `PRIMARY_INFERENCE = "pooled"` (bawaan) atau
-`"fold"`. Keduanya selalu dihitung dan disimpan di JSON (`analysis.pooled`,
-`analysis.inference_summary`); pilihan ini hanya menentukan putusan yang ditonjolkan di insight.
-
-## Perubahan v3.3 (3 November 2026)
-
-| Aspek | v3.2 | v3.3 | Landasan |
-|---|---|---|---|
-| Bootstrap | B = 500, p terkecil 0,004; keluarga 24 sampai 64 uji mustahil signifikan setelah Holm | B = 9999 (metrik MAE), B = 999 (EVT, baris pertama bobot yang sama) | Davidson & MacKinnon (2000) |
-| Keluarga uji | Delta-xi bercampur dengan gap MAE | keluarga EVT terpisah (F1-EVT, F2-EVT); putusan H1 dari 3 gap MAE | Bender & Lange (2001) |
-| Pembanding EVT | Hill dan Moment | Moment saja (Hill hanya sah untuk xi > 0); presisi dan MDE dilaporkan | Hill (1975); Dekkers, Einmahl, & de Haan (1989) |
-| Bobot aman | termasuk Delta-xi, encoding full saja | gap MAE saja; per encoding (full, member5, membermean) dan per jalur | ragam asimtotik Pickands (Dekkers & de Haan, 1989) |
-| Pengguna baru | F3 membandingkan dua populasi dengan bobot independen | F3 berpasangan (pengguna sama); F3b profil demografi vs Default | bootstrap berpasangan |
-| Ablation | encoding hanya-anggota di warm; NMF dengan bias | encoding hanya-anggota di warm dan cold; F5b; NMF dengan bias dihapus | dokumentasi Surprise |
-| Perancu | tidak ada | BaselineOnly per fold (F8) dan strata jumlah rating | Koren (2010); Ekstrand dkk. (2018) |
-| H2 | putusan konfirmatori | deskriptif (titik k x alpha tidak saling bebas) | |
-| Grid | k maks 100; optimum tuning di batas grid | k = 200 masuk grid utama; grid tuning diperluas; diagnostik k = 300 | |
-| Cache | tidak mencatat hyperparameter | nama berkas memuat sidik hyperparameter; tulis atomik; `outputs/cache_v3.3/` | |
-| Divergensi | tidak diperiksa | MAE latih > MAE rata-rata global = divergen, dikeluarkan dari uji | |
-
-## Perubahan v3.2 (2 November 2026)
-
-| Aspek | v3.1 | v3.2 |
-|---|---|---|
-| Fold-in pengguna baru | lambda dipakai sekali | lambda x jumlah pseudo-observasi, sesuai fungsi objektif pelatihan |
-| Rentang k EVT | 5% sampai 20% dari n | 1% sampai 5% dari n; jumlah eksposur disimpan untuk uji sensitivitas; Moment sebagai uji ketahanan utama |
-| Hipotesis Kedua | Spearman lintas k x alpha | Spearman parsial dengan alpha dikontrol |
-| Grid tuning | SVD lr <= 0,01, epoch <= 40; NMF epoch <= 100 | SVD lr <= 0,02, epoch <= 80; NMF epoch <= 200; k = 200 diagnostik; parameter di batas grid ditandai |
-| Data tidak lengkap | putusan tertulis "tidak berbeda" | putusan "data belum tersedia/lengkap", ditambah analysis.completeness |
-| Cache | outputs/cache/ | outputs/cache_v3.2/ (cache lama tidak terpakai) |
-| Sel gagal | running berhenti | sel dicatat sebagai `*.failed`, running berlanjut, dicoba ulang pada running berikutnya |
-| NMF dengan bias (ablation) | ZeroDivisionError menghentikan running | epoch dipangkas setengah (minimal 25) bila gagal; epoch terpakai dicatat (`fallback_epochs`) |
-
-## 0. Kelompok pekerjaan
-
-| Kelompok | Kategori MovieLens 1M | Landasan |
-|---|---|---|
-| Keahlian tinggi | executive/managerial, academic/educator, technician/engineer, programmer, writer, artist, doctor/health care, scientist, lawyer | ISCO-08 kelompok utama 1-3 (skill level 3-4), ILO |
-| Keahlian menengah | sales/marketing, clerical/admin, customer service, tradesman/craftsman, farmer | ISCO-08 kelompok utama 4-8 (skill level 2), ILO; sales/marketing ambigu |
-| Pelajar/mahasiswa | K-12 student, college/grad student | Resolusi statistik ketenagakerjaan ILO (ICLS): status aktivitas "studies" |
-| Tidak bekerja | retired, homemaker, unemployed | Resolusi ICLS: not in employment |
-| Tidak terklasifikasi | other, self-employed | tanpa informasi; self-employed adalah status dalam pekerjaan (ICSE-18) |
-
-Kelompok tak terklasifikasi dipakai sebagai nilai input, tetapi tidak dihitung dalam metrik
-disparitas pekerjaan.
+> **Versi yang dirujuk Buku TA:** *tag* [`buku-ta-v1`](https://github.com/Fall-Llihc/SVD-NMF-BTSITC2026/tree/buku-ta-v1). Cabang `main` bisa berubah sesudah tanggal itu.
 
 ---
 
-## 1. Perubahan utama dari v2
+## Ringkasan
 
-| Aspek | v2 | v3 |
-|---|---|---|
-| Validasi | 1 split (seed 42) | 5-fold: rating per pengguna dan partisi pengguna cold-start |
-| Atribut input | gender, usia | gender, usia, kelompok pekerjaan (8 kategori input pengguna baru) |
-| Hyperparameter | tetap (k = 50, nilai baseline) | tuning per model x k pada data validasi, alpha = 0, kriteria MAE |
-| Grid | alpha saja | k {10, 20, 50, 100, 200} x alpha {0, 1, 2, 4, 8} x 5 fold (v3.3) |
-| Encoding pseudo-item | anggota 5, bukan anggota 1 | + ablation hanya-anggota (nilai 5) dan hanya-anggota (nilai rata-rata pengguna) |
-| Rumus Pickands | urutan menaik, k = n/4 | urutan menurun (memperbaiki Persamaan 2.16), rentang k 5% sampai 20%, aturan ties, Hill dan Moment sebagai pembanding |
-| Top-N eksposur | Top-10 | Top-100 (utama) dan Top-10, ambang popularitas 20 rating untuk kedua model |
-| Klaim pengguna baru | gap mentah | excess gap relatif (dikoreksi uji permutasi), CI bootstrap, uji cold vs warm |
-| Probe laten | tanpa pembanding | baseline probe kelompok pekerjaan dari gender dan usia (hanya pada konfigurasi tanpa pekerjaan sebagai input) |
-| Ablation input | tidak ada | gender + usia saja (efek marginal pekerjaan, F7) |
-| Uji statistik | CI per perbandingan | bootstrap berpasangan lintas konfigurasi, Holm per keluarga, mayoritas 4 dari 5 fold |
-| Trade-off | titik kompromi | front Pareto dengan dominasi kokoh antar fold |
-| Kontrol baseline | otomatis pada alpha = 0 | pelatihan kontrol terpisah dengan hyperparameter v2 |
+Penelitian ini membandingkan **Singular Value Decomposition (SVD)** dan **Non-negative Matrix Factorization (NMF)** pada MovieLens 1M. Fokusnya adalah kesenjangan galat dan kesenjangan rekomendasi antarkelompok gender, usia, dan pekerjaan. Atribut demografis dimasukkan sebagai *pseudo-item* dengan dua skema pengodean:
+- pengodean kontras (*full*);
+- *member-only encoding* (*member5*, *membermean*).
 
----
+Evaluasi memakai validasi silang 5-*fold* pada dua jalur:
+- **pengguna lama**: pengguna yang sudah memiliki riwayat rating di data latih;
+- **pengguna baru**: pengguna yang diprediksi lewat *fold-in*.
 
-## 2. Struktur proyek
+Prediktor *baseline* (`BaselineOnly`) dipakai sebagai pembanding.
 
-```
-OpsiC-v3/
-├── OpsiC_v3_Demographic_SVD_NMF.ipynb   satu-satunya notebook (variabel STAGE)
-├── README.md / SETUP_KAGGLE.md / SETUP_LOKAL.md
-├── requirements.txt / environment.yml
-├── src/
-│   ├── config.py       konstanta dan seluruh aturan protokol
-│   ├── data.py         memuat data, kelompok pekerjaan, 5-fold, kontrol baseline
-│   ├── eda.py          analisis eksploratori (Subbab 3.3)
-│   ├── features.py     pseudo-item (gender, usia, pekerjaan), tiga varian encoding, bobot relatif
-│   ├── models.py       pelatihan, prediksi tervektorisasi, Top-N, fold-in
-│   ├── tuning.py       tuning per model x k
-│   ├── evt.py          Pickands, Hill, Moment
-│   ├── stats_tools.py  bootstrap berpasangan, permutasi, Holm
-│   ├── latent.py       ruang laten, probe, baseline probe, cosinus pseudo-item
-│   ├── evaluation.py   evaluasi satu sel (warm atau cold-start)
-│   ├── experiment.py   grid bertahap dengan cache, kontrol baseline
-│   ├── analysis.py     seluruh aturan keputusan (F1 sampai F6, Pareto, bobot aman)
-│   ├── report.py       insight otomatis
-│   ├── plots.py        grafik 01 sampai 10
-│   └── recorder.py     JSON hasil
-├── data/ml-1m/          ratings.dat, users.dat, movies.dat
-├── data/reference/      hasil baseline untuk kontrol reprodusibilitas
-└── outputs/             cache_v3.3/, figures/, hasil_running_opsiC_v3.json
-```
-
----
-
-## 3. Menjalankan
-
-1. Letakkan `ratings.dat`, `users.dat`, `movies.dat` di `data/ml-1m/`.
-2. `pip install -r requirements.txt`
-3. Buka notebook, atur `STAGE`, lalu **Run All**.
-
-| STAGE | Isi |
+| Komponen | Isi |
 |---|---|
-| `"tuning"` | tuning hyperparameter (menghasilkan `outputs/cache_v3.3/tuning.json` dan k terpilih) |
-| `"control"` | kontrol reprodusibilitas baseline |
-| `"baseline"` | prediktor BaselineOnly per fold (v3.3) |
-| `"k50"`, `"k10_20"`, `"k100"`, `"k200"` | grid utama per kelompok k |
-| `"ablation"` | encoding hanya-anggota (warm + cold) dan input tanpa pekerjaan, pada k terpilih |
-| `"all"` | semua tahap berurutan |
-| `"analysis"` | analisis saja dari cache yang ada |
-| daftar | misalnya `["tuning", "control", "k50", "k10_20"]` |
+| Model | SVD (Surprise, `biased=True`, *k* terpilih 20) dan NMF (tanpa bias, *k* terpilih 200), grid *k* ∈ {10, 20, 50, 100, 200} |
+| Bobot demografis | α ∈ {0, 1, 2, 4, 8} |
+| Metrik akurasi | MAE, RMSE, *Precision*@10 |
+| Metrik keadilan | Kesenjangan MAE ΔG, ΔA, ΔO; *Demographic Parity* (ΔDP, ambang rating 4); amplifikasi genre A(α) |
+| *Extreme Value Theory* | *Pickands Estimator* dan *Moment Estimator* pada eksposur Top-100 |
+| Inferensi | *Paired bootstrap* (B = 9.999), uji *t* terkoreksi Nadeau-Bengio, koreksi Holm, noninferioritas, *front* Pareto, korelasi Spearman parsial |
 
-Setiap sel disimpan di `outputs/cache_v3.3/`; menjalankan ulang melewati sel yang sudah ada.
-Bagian analisis selalu berjalan di akhir notebook dan menulis
-`outputs/hasil_running_opsiC_v3.json`. Putusan akhir hanya sah setelah semua tahap selesai.
-
-`QUICK_MODE = True` menjalankan grid kecil (2 fold, k 10 dan 20, alpha 0, 1, 4) untuk menguji
-alur. Hasil mode cepat tidak untuk dilaporkan.
+**Hasil utama** (rata-rata per *fold*, rincian di Bab 4 buku):
+- Tanpa masukan demografis, kesenjangan galat SVD dan NMF tidak berbeda signifikan. Pada kesenjangan gender pengguna lama, selisih SVD dikurangi NMF adalah −0,0002 (IK 95% [−0,0016; 0,0012]), dan tidak satu *fold* pun berbeda signifikan.
+- SVD lebih timpang pada ΔDP gender pengguna lama (+0,0057, p<sub>Holm</sub> = 0,014) dan ΔDP usia pengguna baru (+0,0403, p<sub>Holm</sub> = 0,002). Keduanya temuan sekunder.
+- Korelasi akurasi dan kesenjangan tidak signifikan setelah koreksi Holm (p<sub>Holm</sub> terkecil 0,144).
+- Kedua hipotesis penelitian tidak didukung.
+- *Pickands Estimator* tidak stabil terhadap pilihan ambang, sehingga hanya dilaporkan sebagai diagnostik.
 
 ---
 
-## 4. Isi JSON hasil
+## Struktur repositori
+
+```
+.
+├── OpsiC_v3_Demographic_SVD_NMF.ipynb   # Notebook utama: penalaan, 700 sel eksperimen, analisis (variabel STAGE)
+├── src/                                 # Modul eksperimen (versi protokol v3.4)
+│   ├── config.py                        # Seluruh parameter: grid k, α, fold, ambang, jumlah bootstrap
+│   ├── data.py, features.py             # Pemuatan MovieLens 1M, pembagian fold, pseudo-item demografis
+│   ├── models.py, tuning.py             # SVD, NMF, BaselineOnly, penalaan k
+│   ├── experiment.py, evaluation.py     # Eksekusi sel, MAE/RMSE/P@10, kesenjangan, ΔDP, amplifikasi
+│   ├── evt.py                           # Pickands dan Moment Estimator
+│   ├── latent.py                        # Analisis representasi laten dan linear probe
+│   ├── stats_tools.py, analysis.py      # Bootstrap, Nadeau-Bengio, Holm, noninferioritas, Pareto, putusan
+│   ├── pooled.py, recorder.py, report.py, utils.py, eda.py
+│   └── plots.py, plots_skripsi.py       # Grafik
+├── recall/                              # Analisis pasca-eksperimen untuk Bab 4 (tanpa pelatihan SVD/NMF)
+│   ├── run_bab4_recall.py               # Menjalankan W1–W5
+│   ├── w1_pergroup.py                   # W1: MAE per kelompok demografis
+│   ├── w2_dp_test.py                    # W2: uji selisih ΔDP SVD dan NMF (deviasi 32)
+│   ├── w3_baseline_rerun.py             # W3: BaselineOnly per fold untuk kedua jalur
+│   ├── w4_kombinasi.py                  # W4: atribut tunggal dan gabungan pengguna baru
+│   ├── w5_verifikasi.py                 # W5: verifikasi angka Bab 4 terhadap JSON
+│   ├── w6_h2_test.py                    # W6: uji Hipotesis Kedua per fold (deviasi 33)
+│   ├── w7_gambar_revisi.py              # W7: Gambar 4.2–4.7
+│   ├── w8_gambar_id.py                  # W8: Gambar 4.1 dan 4.8 berlabel Indonesia
+│   └── __init__.py, io_utils.py, style.py
+├── outputs/
+│   ├── hasil_running_opsiC_v3.json                  # JSON utama (4 Nov 2026, Python 3.11.18)
+│   ├── hasil_running_opsiC_v3_analisis_10des.json   # Analisis ulang dari sel yang sama (10 Des 2026)
+│   ├── cache_v3.3/                                  # Cache prediksi per sel
+│   ├── figures/                                     # Grafik 01–13 keluaran notebook
+│   └── bab4_recall/                                 # Keluaran W1–W8, manifest.json, logs/, README.md
+├── kaggle_run-py-v3/                    # Salinan kode untuk eksekusi di Kaggle (tidak dipakai buku)
+├── PRD_Bab4_Recall_OpsiC_v3.md          # Spesifikasi analisis recall
+├── SETUP_LOKAL.md, SETUP_KAGGLE.md      # Panduan lingkungan
+├── environment.yml, requirements.txt, requirements_freeze.txt
+└── RELEASE_NOTES.md
+```
+
+---
+
+## Persiapan
+
+### Lingkungan
+
+Hasil di buku diperoleh dengan Python 3.11.18, NumPy 2.4.6, pandas 3.1.0, SciPy 1.17.1, scikit-learn 1.9.1, scikit-surprise 1.1.5, dan matplotlib 3.11.2 (tercatat di `environment` pada JSON utama). Eksperimen dijalankan pada satu PC (Windows 11, Intel Core i7-13700, RAM 32 GB) secara sekuensial.
+
+Lingkungan yang setara dengan buku:
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
+pip install numpy==2.4.6 pandas==3.1.0 scipy==1.17.1 scikit-learn==1.9.1 scikit-surprise==1.1.5 matplotlib==3.11.2 jupyter nbconvert
+```
+
+Alternatif:
+- `pip install -r requirements.txt` (versi tidak dikunci, kecuali scikit-surprise 1.1.5);
+- `conda env create -f environment.yml` (Python 3.11, rincian di `SETUP_LOKAL.md`);
+- `pip install -r requirements_freeze.txt`, yaitu lingkungan Python 3.14 yang dipakai untuk analisis ulang 10 Des dan skrip `recall/` (NumPy 2.5.5, SciPy 1.18.1).
+
+### Data
+
+MovieLens 1M tidak disertakan karena lisensi GroupLens.
+
+1. Unduh dari <https://grouplens.org/datasets/movielens/1m/>.
+2. Ekstrak `ratings.dat`, `users.dat`, dan `movies.dat` ke `data/ml-1m/` di akar repositori. Folder ini adalah `DATA_DIR` pada `src/config.py`. Lokasi lain dapat dipakai lewat variabel lingkungan `OPSI_DATA_DIR`.
+3. Opsional: tahap `"control"` membandingkan hasilnya dengan `data/reference/baseline_v3_combined_analysis.json` bila berkas itu ada. Salinannya tersedia di `kaggle_run-py-v3/baseline_v3_combined_analysis.json`. Bila berkas tidak ada, perbandingan dilewati.
+
+Folder `data/` diabaikan Git (`.gitignore`).
+
+---
+
+## Reproduksi
+
+Jalankan semua perintah dari akar repositori.
+
+| Tahap | Perintah | Waktu |
+|---|---|---|
+| 1. Penalaan, 700 sel eksperimen, dan analisis | Jalankan notebook dengan `STAGE = "all"`. Bagian analisis di akhir notebook menulis `outputs/hasil_running_opsiC_v3.json` | Sekitar 16 jam (penalaan 1,5 jam, 700 sel 14,7 jam, analisis 2,5 menit) |
+| 1a. Analisis saja | Jalankan notebook dengan `STAGE = "analysis"`. Notebook memakai cache di `outputs/cache_v3.3/` tanpa pelatihan | Sekitar 2,5 menit |
+| 2. Analisis Bab 4 | `python -m recall.run_bab4_recall --skip-rerun` | Beberapa menit |
+| 3. Uji Hipotesis Kedua dan gambar | `python -m recall.w6_h2_test`, `python -m recall.w7_gambar_revisi`, `python -m recall.w8_gambar_id` | Kurang dari 1 menit |
+
+Catatan:
+- Nilai `STAGE` lain (`"tuning"`, `"control"`, `"baseline"`, `"k50"`, `"k10_20"`, `"k100"`, `"k200"`, `"ablation"`, atau daftar tahap) menjalankan tahap tertentu saja. Sel yang sudah ada di cache tidak dilatih ulang.
+- `QUICK_MODE = True` menjalankan grid kecil untuk menguji alur. Hasilnya tidak untuk dilaporkan.
+- Tahap 2 dan 3 tidak melatih SVD atau NMF. Keduanya membaca `outputs/hasil_running_opsiC_v3.json` dan cache.
+- Tahap 2 tetap membutuhkan data MovieLens di `data/ml-1m/` karena W5 membaca `ratings.dat`. Opsi `--skip-rerun` memakai hasil W3 yang sudah ada di `outputs/bab4_recall/03_baseline_rerun/`. Tanpa opsi itu, BaselineOnly dilatih ulang per *fold*.
+
+---
+
+## Pemetaan ke Buku TA
+
+| Bagian buku | Isi | Sumber di repositori |
+|---|---|---|
+| Tabel 3.8 | *k* terpilih hasil penalaan | `outputs/hasil_running_opsiC_v3.json` (kunci `tuning`) |
+| Tabel 4.1 | MAE, RMSE, P@10 pengguna lama dan baru | JSON utama; diverifikasi di `outputs/bab4_recall/05_verifikasi_bab4/` |
+| Tabel 4.2 | MAE per kelompok demografis | `outputs/bab4_recall/01_pergroup/` |
+| Tabel 4.3 | Selisih kesenjangan SVD dan NMF (Hipotesis Pertama, F1) | JSON utama, `analysis.h1` |
+| Tabel 4.4 | ΔDP dan uji selisihnya (F1-ΔDP) | `outputs/bab4_recall/02_dp_test/dp_test.json`; ΔDP *baseline* di `03_baseline_rerun/` |
+| Tabel 4.5 | Faktorisasi dibandingkan prediktor *baseline* | `outputs/bab4_recall/03_baseline_rerun/` |
+| Tabel 4.7, Gambar 4.3–4.7 | Atribut tunggal dan gabungan pengguna baru | `outputs/bab4_recall/04_kombinasi/`, `07_gambar_revisi/` |
+| Gambar 4.1 | Kesenjangan terhadap α | `outputs/bab4_recall/08_gambar_id/R_disparitas_alpha_full.png` |
+| Gambar 4.2 | Perbandingan skema pengodean pengguna lama | `outputs/bab4_recall/07_gambar_revisi/R_warm_encoding.png` |
+| Tabel 4.8, Gambar 4.8 | *Front* Pareto | JSON utama, `analysis.pareto`; `08_gambar_id/R_pareto_full.png` |
+| Tabel 4.9 | Korelasi parsial per *fold* (Hipotesis Kedua) | `outputs/bab4_recall/06_h2_test/h2_test.json` dan `.csv` |
+| Tabel 4.10–4.11, Gambar 4.9 | Indeks ekor dan diagnostik EVT | JSON utama, `analysis.evt` dan `analysis.evt_precision` |
+| Lampiran B | Deviasi protokol | JSON utama, `analysis.deviations` (31 butir) dan bagian **Deviasi** di bawah |
+
+### Isi JSON utama
 
 | Kunci | Isi |
 |---|---|
-| `config` | seluruh konstanta dan aturan keputusan |
-| `tuning`, `control` | hasil tuning, k terpilih, diagnostik batas grid, kontrol baseline |
-| `dataset`, `eda`, `preprocessing` | info data, EDA, ringkasan split per fold |
-| `analysis.table` | satu baris per sel: jalur, kategori input, model, k, alpha, seed (= indeks fold), encoding, variant, seluruh metrik titik |
-| `analysis.aggregate` | rata-rata dan sd antar fold |
-| `analysis.h1`, `analysis.h2` | uji dan putusan hipotesis |
-| `analysis.alpha_effect`, `safe_alpha`, `new_users`, `new_user_profile`, `amplification`, `mechanism`, `encoding_effect`, `leakage`, `occupation_effect`, `confound` | keluarga uji F2 sampai F8 (keluarga EVT di kunci `evt` masing-masing) |
-| `analysis.evt_precision` | SD bootstrap dan asimtotik indeks ekor, MDE Delta-xi |
-| `analysis.completeness` | sel hilang, baseline hilang, sel divergen; putusan sah hanya bila `complete = true` |
-| `analysis.pareto`, `analysis.evt`, `analysis.popularity` | trade-off, diagnostik EVT, sensitivitas ambang |
-| `analysis.rankings` | Top-10 per profil gender x usia x kelompok pekerjaan (fold 0, k terpilih) |
-| `analysis.deviations` | penyesuaian protokol saat implementasi |
-| `insights` | ringkasan otomatis |
+| `config`, `environment` | Seluruh konstanta, aturan keputusan, dan versi pustaka |
+| `tuning`, `control` | Hasil penalaan, *k* terpilih, kontrol reprodusibilitas |
+| `dataset`, `eda`, `preprocessing` | Info data, EDA, ringkasan pembagian per *fold* |
+| `analysis.table` | Satu baris per sel: jalur, kategori masukan, model, *k*, α, `seed` (indeks *fold*), skema pengodean, seluruh metrik |
+| `analysis.aggregate` | Rata-rata dan SD antar-*fold* |
+| `analysis.h1`, `analysis.h2` | Uji dan putusan hipotesis versi protokol |
+| `analysis.pooled`, `analysis.inference_summary` | Inferensi gabungan lintas *fold* dan ringkasan putusan |
+| `analysis.pareto`, `analysis.evt`, `analysis.evt_precision` | *Trade-off* dan diagnostik EVT |
+| `analysis.rankings` | Top-10 per profil pengguna baru (*fold* 0, *k* terpilih) |
+| `analysis.deviations` | Penyesuaian protokol saat implementasi |
+
+---
+
+## Dua berkas JSON
+
+| Berkas | Tanggal | SHA-256 (awal) | Keterangan |
+|---|---|---|---|
+| `outputs/hasil_running_opsiC_v3.json` | 4 Nov 2026 | `d3430688…` | Keluaran asli notebook (Python 3.11.18), sesuai Tabel 3.1 buku |
+| `outputs/hasil_running_opsiC_v3_analisis_10des.json` | 10 Des 2026 | `334c5e94…` | Tahap analisis dijalankan ulang dari cache sel yang sama dengan Python 3.14.7 |
+
+Selisih kedua berkas hanya pada orde 10⁻⁸, berasal dari *bootstrap*, dan tidak mengubah satu pun putusan.
+
+Sumber tiap keluaran `outputs/bab4_recall/`:
+- W1–W5 (`01_pergroup` sampai `05_verifikasi_bab4`, `manifest.json`, `logs/run.log`) dihitung dari JSON 4 Nov. Hash `d3430688…` tercatat di `manifest.json`, `pergroup.json`, `dp_test.json`, dan `verifikasi_bab4.json`.
+- W6 (`06_h2_test`) dihitung dari JSON 10 Des. Hash `334c5e94…` tercatat di `h2_test.json`.
+- W7 dan W8 (`07_gambar_revisi`, `08_gambar_id`) dibuat sesudah analisis ulang 10 Des dan tidak mencatat hash.
+
+Di repositori ini, skrip `recall/` membaca `outputs/hasil_running_opsiC_v3.json`, yaitu JSON 4 Nov.
+
+---
+
+## Deviasi dari protokol
+
+Protokol v3.4 mencatat 31 deviasi di `analysis.deviations`. Dua analisis ditambahkan setelah eksperimen utama:
+
+| No. | Analisis | Perubahan | Alasan |
+|---|---|---|---|
+| 32 | Uji F1-ΔDP (`recall/w2_dp_test.py`) | Selisih ΔDP SVD dan NMF pada α = 0 diuji dengan uji *t* Nadeau-Bengio dan koreksi Holm (6 uji). Hasilnya temuan sekunder dan tidak menentukan putusan Hipotesis Pertama | ΔDP direncanakan di proposal, tetapi belum diuji di protokol v3.4 |
+| 33 | Uji Hipotesis Kedua per *fold* (`recall/w6_h2_test.py`) | Korelasi Spearman parsial dihitung per *fold* (25 konfigurasi *k* × α, α dikendalikan), ditransformasi Fisher-z, lalu diuji dengan Nadeau-Bengio dan koreksi Holm (6 uji) | Uji inferensial Hipotesis Kedua tanpa memperlakukan 25 konfigurasi sebagai pengamatan bebas |
+
+---
+
+## Sitasi
+
+```
+A. F. F. Puspita, "Analisis Bias Demografis pada SVD dan NMF dalam Sistem Rekomendasi
+Menggunakan Pendekatan Extreme Value Theory," Tugas Akhir, Program Studi Sarjana Sains Data,
+Fakultas Informatika, Universitas Telkom, Bandung, 2026.
+```
+
+Dataset: F. M. Harper dan J. A. Konstan, "The MovieLens Datasets: History and Context," *ACM Transactions on Interactive Intelligent Systems*, vol. 5, no. 4, 2015.
