@@ -1,0 +1,771 @@
+path,scenario,model,k,alpha,fold,attribute,group,mae
+warm,-,NMF,200.0,0.0,0,gender,F,0.6942299695105522
+warm,-,NMF,200.0,0.0,1,gender,F,0.6997977518274301
+warm,-,NMF,200.0,0.0,2,gender,F,0.6948035831284645
+warm,-,NMF,200.0,0.0,3,gender,F,0.6976032524925748
+warm,-,NMF,200.0,0.0,4,gender,F,0.6989929393109695
+warm,-,NMF,200.0,0.0,0,gender,M,0.6622321389226842
+warm,-,NMF,200.0,0.0,1,gender,M,0.6625750276541142
+warm,-,NMF,200.0,0.0,2,gender,M,0.662786374302884
+warm,-,NMF,200.0,0.0,3,gender,M,0.6603351650427041
+warm,-,NMF,200.0,0.0,4,gender,M,0.6616823215803352
+warm,-,NMF,200.0,0.0,0,age_group,Under 18,0.7499877790729825
+warm,-,NMF,200.0,0.0,1,age_group,Under 18,0.7368390086340624
+warm,-,NMF,200.0,0.0,2,age_group,Under 18,0.7331540318074593
+warm,-,NMF,200.0,0.0,3,age_group,Under 18,0.731533463981717
+warm,-,NMF,200.0,0.0,4,age_group,Under 18,0.7407061012522861
+warm,-,NMF,200.0,0.0,0,age_group,18-24,0.6923420821638344
+warm,-,NMF,200.0,0.0,1,age_group,18-24,0.6977815090038711
+warm,-,NMF,200.0,0.0,2,age_group,18-24,0.6949344208783149
+warm,-,NMF,200.0,0.0,3,age_group,18-24,0.6977631868394507
+warm,-,NMF,200.0,0.0,4,age_group,18-24,0.6966426054333316
+warm,-,NMF,200.0,0.0,0,age_group,25-34,0.6689578219954309
+warm,-,NMF,200.0,0.0,1,age_group,25-34,0.6705081891263724
+warm,-,NMF,200.0,0.0,2,age_group,25-34,0.6689585883209437
+warm,-,NMF,200.0,0.0,3,age_group,25-34,0.6662780983957834
+warm,-,NMF,200.0,0.0,4,age_group,25-34,0.6684940972753654
+warm,-,NMF,200.0,0.0,0,age_group,35-44,0.6570121488836232
+warm,-,NMF,200.0,0.0,1,age_group,35-44,0.6566701736504628
+warm,-,NMF,200.0,0.0,2,age_group,35-44,0.6586545541650339
+warm,-,NMF,200.0,0.0,3,age_group,35-44,0.6578353963489979
+warm,-,NMF,200.0,0.0,4,age_group,35-44,0.6586857004549705
+warm,-,NMF,200.0,0.0,0,age_group,45-49,0.6540246396092229
+warm,-,NMF,200.0,0.0,1,age_group,45-49,0.6533058681434095
+warm,-,NMF,200.0,0.0,2,age_group,45-49,0.6546096035908779
+warm,-,NMF,200.0,0.0,3,age_group,45-49,0.6580836804532011
+warm,-,NMF,200.0,0.0,4,age_group,45-49,0.6512791258285244
+warm,-,NMF,200.0,0.0,0,age_group,50-55,0.6500964443775012
+warm,-,NMF,200.0,0.0,1,age_group,50-55,0.6601338686899236
+warm,-,NMF,200.0,0.0,2,age_group,50-55,0.6539210134896758
+warm,-,NMF,200.0,0.0,3,age_group,50-55,0.6510148219194526
+warm,-,NMF,200.0,0.0,4,age_group,50-55,0.6550083170094201
+warm,-,NMF,200.0,0.0,0,age_group,56+,0.6604971818055312
+warm,-,NMF,200.0,0.0,1,age_group,56+,0.654496528172896
+warm,-,NMF,200.0,0.0,2,age_group,56+,0.6570701055121438
+warm,-,NMF,200.0,0.0,3,age_group,56+,0.6441482633246505
+warm,-,NMF,200.0,0.0,4,age_group,56+,0.6584677585146003
+warm,-,NMF,200.0,0.0,0,occ_group,Keahlian tinggi,0.6648088556386648
+warm,-,NMF,200.0,0.0,1,occ_group,Keahlian tinggi,0.6661846387110129
+warm,-,NMF,200.0,0.0,2,occ_group,Keahlian tinggi,0.6654347923006242
+warm,-,NMF,200.0,0.0,3,occ_group,Keahlian tinggi,0.664876717105063
+warm,-,NMF,200.0,0.0,4,occ_group,Keahlian tinggi,0.6663772774507681
+warm,-,NMF,200.0,0.0,0,occ_group,Keahlian menengah,0.6685432254100007
+warm,-,NMF,200.0,0.0,1,occ_group,Keahlian menengah,0.6664701414153287
+warm,-,NMF,200.0,0.0,2,occ_group,Keahlian menengah,0.6676077544480722
+warm,-,NMF,200.0,0.0,3,occ_group,Keahlian menengah,0.6666990867131405
+warm,-,NMF,200.0,0.0,4,occ_group,Keahlian menengah,0.6665261772444339
+warm,-,NMF,200.0,0.0,0,occ_group,Pelajar/mahasiswa,0.6977453138052612
+warm,-,NMF,200.0,0.0,1,occ_group,Pelajar/mahasiswa,0.7034315012885144
+warm,-,NMF,200.0,0.0,2,occ_group,Pelajar/mahasiswa,0.7002268306014863
+warm,-,NMF,200.0,0.0,3,occ_group,Pelajar/mahasiswa,0.6997500490073633
+warm,-,NMF,200.0,0.0,4,occ_group,Pelajar/mahasiswa,0.6979318397258473
+warm,-,NMF,200.0,0.0,0,occ_group,Tidak bekerja,0.6848691724989455
+warm,-,NMF,200.0,0.0,1,occ_group,Tidak bekerja,0.6849849378850961
+warm,-,NMF,200.0,0.0,2,occ_group,Tidak bekerja,0.6857037463905732
+warm,-,NMF,200.0,0.0,3,occ_group,Tidak bekerja,0.6808772887552103
+warm,-,NMF,200.0,0.0,4,occ_group,Tidak bekerja,0.6808955606797099
+warm,-,NMF,200.0,0.0,0,occ_group,Tidak terklasifikasi,0.6591343695702252
+warm,-,NMF,200.0,0.0,1,occ_group,Tidak terklasifikasi,0.6607089644882224
+warm,-,NMF,200.0,0.0,2,occ_group,Tidak terklasifikasi,0.658651012318106
+warm,-,NMF,200.0,0.0,3,occ_group,Tidak terklasifikasi,0.65578600169608
+warm,-,NMF,200.0,0.0,4,occ_group,Tidak terklasifikasi,0.6608492807807512
+warm,-,NMF,200.0,1.0,0,gender,F,0.69499502100962
+warm,-,NMF,200.0,1.0,1,gender,F,0.7005163641034575
+warm,-,NMF,200.0,1.0,2,gender,F,0.6951055702020413
+warm,-,NMF,200.0,1.0,3,gender,F,0.6984439662815156
+warm,-,NMF,200.0,1.0,4,gender,F,0.6990575261756891
+warm,-,NMF,200.0,1.0,0,gender,M,0.6619031882420596
+warm,-,NMF,200.0,1.0,1,gender,M,0.6622393311395447
+warm,-,NMF,200.0,1.0,2,gender,M,0.6626419212540348
+warm,-,NMF,200.0,1.0,3,gender,M,0.6601944753423958
+warm,-,NMF,200.0,1.0,4,gender,M,0.6614612409749808
+warm,-,NMF,200.0,1.0,0,age_group,Under 18,0.7493752837038052
+warm,-,NMF,200.0,1.0,1,age_group,Under 18,0.7386109744833042
+warm,-,NMF,200.0,1.0,2,age_group,Under 18,0.7372954479807482
+warm,-,NMF,200.0,1.0,3,age_group,Under 18,0.7309414545606457
+warm,-,NMF,200.0,1.0,4,age_group,Under 18,0.7448892034920485
+warm,-,NMF,200.0,1.0,0,age_group,18-24,0.6917674556691803
+warm,-,NMF,200.0,1.0,1,age_group,18-24,0.696031668491452
+warm,-,NMF,200.0,1.0,2,age_group,18-24,0.6942810116242644
+warm,-,NMF,200.0,1.0,3,age_group,18-24,0.6963415583697934
+warm,-,NMF,200.0,1.0,4,age_group,18-24,0.6962365781572297
+warm,-,NMF,200.0,1.0,0,age_group,25-34,0.6690594554308059
+warm,-,NMF,200.0,1.0,1,age_group,25-34,0.6700231238434955
+warm,-,NMF,200.0,1.0,2,age_group,25-34,0.6692855713624024
+warm,-,NMF,200.0,1.0,3,age_group,25-34,0.6667232470768735
+warm,-,NMF,200.0,1.0,4,age_group,25-34,0.6676181677318503
+warm,-,NMF,200.0,1.0,0,age_group,35-44,0.6574454667591728
+warm,-,NMF,200.0,1.0,1,age_group,35-44,0.6576478013053694
+warm,-,NMF,200.0,1.0,2,age_group,35-44,0.6585033062946343
+warm,-,NMF,200.0,1.0,3,age_group,35-44,0.6587494724518427
+warm,-,NMF,200.0,1.0,4,age_group,35-44,0.659230107323031
+warm,-,NMF,200.0,1.0,0,age_group,45-49,0.6531708792957127
+warm,-,NMF,200.0,1.0,1,age_group,45-49,0.6530593821001601
+warm,-,NMF,200.0,1.0,2,age_group,45-49,0.6538459841657986
+warm,-,NMF,200.0,1.0,3,age_group,45-49,0.6596337695564598
+warm,-,NMF,200.0,1.0,4,age_group,45-49,0.6517783258988085
+warm,-,NMF,200.0,1.0,0,age_group,50-55,0.6492384839204669
+warm,-,NMF,200.0,1.0,1,age_group,50-55,0.6619392047003473
+warm,-,NMF,200.0,1.0,2,age_group,50-55,0.6530681282769101
+warm,-,NMF,200.0,1.0,3,age_group,50-55,0.6502048323488994
+warm,-,NMF,200.0,1.0,4,age_group,50-55,0.6531870427120122
+warm,-,NMF,200.0,1.0,0,age_group,56+,0.6623082859187228
+warm,-,NMF,200.0,1.0,1,age_group,56+,0.6566557137226995
+warm,-,NMF,200.0,1.0,2,age_group,56+,0.6570484839868722
+warm,-,NMF,200.0,1.0,3,age_group,56+,0.6428272307567452
+warm,-,NMF,200.0,1.0,4,age_group,56+,0.6620781422370623
+warm,-,NMF,200.0,1.0,0,occ_group,Keahlian tinggi,0.664444123597924
+warm,-,NMF,200.0,1.0,1,occ_group,Keahlian tinggi,0.6656305937050316
+warm,-,NMF,200.0,1.0,2,occ_group,Keahlian tinggi,0.6647843402947924
+warm,-,NMF,200.0,1.0,3,occ_group,Keahlian tinggi,0.6641541871176672
+warm,-,NMF,200.0,1.0,4,occ_group,Keahlian tinggi,0.6656827433442248
+warm,-,NMF,200.0,1.0,0,occ_group,Keahlian menengah,0.6695362682655529
+warm,-,NMF,200.0,1.0,1,occ_group,Keahlian menengah,0.6679551810248396
+warm,-,NMF,200.0,1.0,2,occ_group,Keahlian menengah,0.6690385843523923
+warm,-,NMF,200.0,1.0,3,occ_group,Keahlian menengah,0.6684101460530952
+warm,-,NMF,200.0,1.0,4,occ_group,Keahlian menengah,0.6665275832665163
+warm,-,NMF,200.0,1.0,0,occ_group,Pelajar/mahasiswa,0.6969977567186564
+warm,-,NMF,200.0,1.0,1,occ_group,Pelajar/mahasiswa,0.701723660140686
+warm,-,NMF,200.0,1.0,2,occ_group,Pelajar/mahasiswa,0.6996918760003384
+warm,-,NMF,200.0,1.0,3,occ_group,Pelajar/mahasiswa,0.6992600470160368
+warm,-,NMF,200.0,1.0,4,occ_group,Pelajar/mahasiswa,0.6978416728675183
+warm,-,NMF,200.0,1.0,0,occ_group,Tidak bekerja,0.6858889342664014
+warm,-,NMF,200.0,1.0,1,occ_group,Tidak bekerja,0.6883220569221492
+warm,-,NMF,200.0,1.0,2,occ_group,Tidak bekerja,0.6861455304955043
+warm,-,NMF,200.0,1.0,3,occ_group,Tidak bekerja,0.6803289492524163
+warm,-,NMF,200.0,1.0,4,occ_group,Tidak bekerja,0.6840478160948633
+warm,-,NMF,200.0,1.0,0,occ_group,Tidak terklasifikasi,0.6596205564777484
+warm,-,NMF,200.0,1.0,1,occ_group,Tidak terklasifikasi,0.6616371530777257
+warm,-,NMF,200.0,1.0,2,occ_group,Tidak terklasifikasi,0.6597585119762744
+warm,-,NMF,200.0,1.0,3,occ_group,Tidak terklasifikasi,0.6578647927774594
+warm,-,NMF,200.0,1.0,4,occ_group,Tidak terklasifikasi,0.6613739433700456
+warm,-,NMF,200.0,2.0,0,gender,F,0.6978228355461095
+warm,-,NMF,200.0,2.0,1,gender,F,0.7031971236237593
+warm,-,NMF,200.0,2.0,2,gender,F,0.6979122576507388
+warm,-,NMF,200.0,2.0,3,gender,F,0.7012358153826764
+warm,-,NMF,200.0,2.0,4,gender,F,0.7014948278739156
+warm,-,NMF,200.0,2.0,0,gender,M,0.663270442429837
+warm,-,NMF,200.0,2.0,1,gender,M,0.6635245294596198
+warm,-,NMF,200.0,2.0,2,gender,M,0.6640043622003238
+warm,-,NMF,200.0,2.0,3,gender,M,0.6617148346023943
+warm,-,NMF,200.0,2.0,4,gender,M,0.6628663363492286
+warm,-,NMF,200.0,2.0,0,age_group,Under 18,0.7525137259856595
+warm,-,NMF,200.0,2.0,1,age_group,Under 18,0.7412651168650635
+warm,-,NMF,200.0,2.0,2,age_group,Under 18,0.7420327923960723
+warm,-,NMF,200.0,2.0,3,age_group,Under 18,0.7359973405284846
+warm,-,NMF,200.0,2.0,4,age_group,Under 18,0.7497407040636123
+warm,-,NMF,200.0,2.0,0,age_group,18-24,0.6932754559020542
+warm,-,NMF,200.0,2.0,1,age_group,18-24,0.6971540958325833
+warm,-,NMF,200.0,2.0,2,age_group,18-24,0.6959007624014153
+warm,-,NMF,200.0,2.0,3,age_group,18-24,0.6978743038334047
+warm,-,NMF,200.0,2.0,4,age_group,18-24,0.69792715257538
+warm,-,NMF,200.0,2.0,0,age_group,25-34,0.6701225416987919
+warm,-,NMF,200.0,2.0,1,age_group,25-34,0.6711463024302462
+warm,-,NMF,200.0,2.0,2,age_group,25-34,0.6706520431271943
+warm,-,NMF,200.0,2.0,3,age_group,25-34,0.6681023641913901
+warm,-,NMF,200.0,2.0,4,age_group,25-34,0.6684792485770921
+warm,-,NMF,200.0,2.0,0,age_group,35-44,0.6594745743499382
+warm,-,NMF,200.0,2.0,1,age_group,35-44,0.6594688716124498
+warm,-,NMF,200.0,2.0,2,age_group,35-44,0.6598516711739913
+warm,-,NMF,200.0,2.0,3,age_group,35-44,0.6604984262241733
+warm,-,NMF,200.0,2.0,4,age_group,35-44,0.6611570640561538
+warm,-,NMF,200.0,2.0,0,age_group,45-49,0.6551830164612722
+warm,-,NMF,200.0,2.0,1,age_group,45-49,0.6549759200113908
+warm,-,NMF,200.0,2.0,2,age_group,45-49,0.6562055604034458
+warm,-,NMF,200.0,2.0,3,age_group,45-49,0.6623192967167972
+warm,-,NMF,200.0,2.0,4,age_group,45-49,0.653882676035608
+warm,-,NMF,200.0,2.0,0,age_group,50-55,0.6518999347915398
+warm,-,NMF,200.0,2.0,1,age_group,50-55,0.6649593568156275
+warm,-,NMF,200.0,2.0,2,age_group,50-55,0.6554185603146501
+warm,-,NMF,200.0,2.0,3,age_group,50-55,0.652016983681245
+warm,-,NMF,200.0,2.0,4,age_group,50-55,0.6550893338561457
+warm,-,NMF,200.0,2.0,0,age_group,56+,0.6669253794092281
+warm,-,NMF,200.0,2.0,1,age_group,56+,0.6609089925656647
+warm,-,NMF,200.0,2.0,2,age_group,56+,0.6600320390485307
+warm,-,NMF,200.0,2.0,3,age_group,56+,0.6471066876618742
+warm,-,NMF,200.0,2.0,4,age_group,56+,0.6667429571459162
+warm,-,NMF,200.0,2.0,0,occ_group,Keahlian tinggi,0.6657842144169626
+warm,-,NMF,200.0,2.0,1,occ_group,Keahlian tinggi,0.6668916509460869
+warm,-,NMF,200.0,2.0,2,occ_group,Keahlian tinggi,0.6659590412542846
+warm,-,NMF,200.0,2.0,3,occ_group,Keahlian tinggi,0.6653016481226725
+warm,-,NMF,200.0,2.0,4,occ_group,Keahlian tinggi,0.6667617998985397
+warm,-,NMF,200.0,2.0,0,occ_group,Keahlian menengah,0.6714057796366014
+warm,-,NMF,200.0,2.0,1,occ_group,Keahlian menengah,0.6704297176918015
+warm,-,NMF,200.0,2.0,2,occ_group,Keahlian menengah,0.6713601077349309
+warm,-,NMF,200.0,2.0,3,occ_group,Keahlian menengah,0.6711599818140476
+warm,-,NMF,200.0,2.0,4,occ_group,Keahlian menengah,0.6684590700859717
+warm,-,NMF,200.0,2.0,0,occ_group,Pelajar/mahasiswa,0.6988360440426076
+warm,-,NMF,200.0,2.0,1,occ_group,Pelajar/mahasiswa,0.7031449459472512
+warm,-,NMF,200.0,2.0,2,occ_group,Pelajar/mahasiswa,0.701725129075473
+warm,-,NMF,200.0,2.0,3,occ_group,Pelajar/mahasiswa,0.701488082055325
+warm,-,NMF,200.0,2.0,4,occ_group,Pelajar/mahasiswa,0.7000650394743039
+warm,-,NMF,200.0,2.0,0,occ_group,Tidak bekerja,0.6903056938086589
+warm,-,NMF,200.0,2.0,1,occ_group,Tidak bekerja,0.6919732526963971
+warm,-,NMF,200.0,2.0,2,occ_group,Tidak bekerja,0.6899419681742543
+warm,-,NMF,200.0,2.0,3,occ_group,Tidak bekerja,0.6845501391737385
+warm,-,NMF,200.0,2.0,4,occ_group,Tidak bekerja,0.6890798360117638
+warm,-,NMF,200.0,2.0,0,occ_group,Tidak terklasifikasi,0.6616709979076317
+warm,-,NMF,200.0,2.0,1,occ_group,Tidak terklasifikasi,0.6634964248989663
+warm,-,NMF,200.0,2.0,2,occ_group,Tidak terklasifikasi,0.6619055106580107
+warm,-,NMF,200.0,2.0,3,occ_group,Tidak terklasifikasi,0.660191435843693
+warm,-,NMF,200.0,2.0,4,occ_group,Tidak terklasifikasi,0.663278419020437
+warm,-,NMF,200.0,4.0,0,gender,F,0.7028447244626244
+warm,-,NMF,200.0,4.0,1,gender,F,0.7079391382820925
+warm,-,NMF,200.0,4.0,2,gender,F,0.7027610599276971
+warm,-,NMF,200.0,4.0,3,gender,F,0.7061708698348993
+warm,-,NMF,200.0,4.0,4,gender,F,0.7059933962803226
+warm,-,NMF,200.0,4.0,0,gender,M,0.666224763470756
+warm,-,NMF,200.0,4.0,1,gender,M,0.6663678555436738
+warm,-,NMF,200.0,4.0,2,gender,M,0.6668811706443825
+warm,-,NMF,200.0,4.0,3,gender,M,0.6647095109403371
+warm,-,NMF,200.0,4.0,4,gender,M,0.6658844764162045
+warm,-,NMF,200.0,4.0,0,age_group,Under 18,0.7587058174041941
+warm,-,NMF,200.0,4.0,1,age_group,Under 18,0.7473235261038778
+warm,-,NMF,200.0,4.0,2,age_group,Under 18,0.7495772653163274
+warm,-,NMF,200.0,4.0,3,age_group,Under 18,0.7435867404356615
+warm,-,NMF,200.0,4.0,4,age_group,Under 18,0.7571531369166988
+warm,-,NMF,200.0,4.0,0,age_group,18-24,0.6965733722628015
+warm,-,NMF,200.0,4.0,1,age_group,18-24,0.7000463134522141
+warm,-,NMF,200.0,4.0,2,age_group,18-24,0.6992017082947766
+warm,-,NMF,200.0,4.0,3,age_group,18-24,0.7012497954103315
+warm,-,NMF,200.0,4.0,4,age_group,18-24,0.7014079963620792
+warm,-,NMF,200.0,4.0,0,age_group,25-34,0.672511863873609
+warm,-,NMF,200.0,4.0,1,age_group,25-34,0.6736469343988828
+warm,-,NMF,200.0,4.0,2,age_group,25-34,0.673186607066402
+warm,-,NMF,200.0,4.0,3,age_group,25-34,0.6707727823458106
+warm,-,NMF,200.0,4.0,4,age_group,25-34,0.6708148362071986
+warm,-,NMF,200.0,4.0,0,age_group,35-44,0.6631067014839773
+warm,-,NMF,200.0,4.0,1,age_group,35-44,0.6627059015007959
+warm,-,NMF,200.0,4.0,2,age_group,35-44,0.6629284438772821
+warm,-,NMF,200.0,4.0,3,age_group,35-44,0.6637192037512673
+warm,-,NMF,200.0,4.0,4,age_group,35-44,0.664567738604088
+warm,-,NMF,200.0,4.0,0,age_group,45-49,0.6591103756630264
+warm,-,NMF,200.0,4.0,1,age_group,45-49,0.6589842767588221
+warm,-,NMF,200.0,4.0,2,age_group,45-49,0.6607225514973413
+warm,-,NMF,200.0,4.0,3,age_group,45-49,0.6667019462190373
+warm,-,NMF,200.0,4.0,4,age_group,45-49,0.6578404435572023
+warm,-,NMF,200.0,4.0,0,age_group,50-55,0.6575285338987018
+warm,-,NMF,200.0,4.0,1,age_group,50-55,0.6700008516204476
+warm,-,NMF,200.0,4.0,2,age_group,50-55,0.6599443963625201
+warm,-,NMF,200.0,4.0,3,age_group,50-55,0.6561628432721898
+warm,-,NMF,200.0,4.0,4,age_group,50-55,0.6592955081771963
+warm,-,NMF,200.0,4.0,0,age_group,56+,0.674276265554623
+warm,-,NMF,200.0,4.0,1,age_group,56+,0.6681692010945791
+warm,-,NMF,200.0,4.0,2,age_group,56+,0.6659963205762518
+warm,-,NMF,200.0,4.0,3,age_group,56+,0.6544212239961587
+warm,-,NMF,200.0,4.0,4,age_group,56+,0.6746481173787731
+warm,-,NMF,200.0,4.0,0,occ_group,Keahlian tinggi,0.6687050941085142
+warm,-,NMF,200.0,4.0,1,occ_group,Keahlian tinggi,0.6697662687986482
+warm,-,NMF,200.0,4.0,2,occ_group,Keahlian tinggi,0.6686488700429317
+warm,-,NMF,200.0,4.0,3,occ_group,Keahlian tinggi,0.6680198031369197
+warm,-,NMF,200.0,4.0,4,occ_group,Keahlian tinggi,0.6693209105513768
+warm,-,NMF,200.0,4.0,0,occ_group,Keahlian menengah,0.6752972208026299
+warm,-,NMF,200.0,4.0,1,occ_group,Keahlian menengah,0.6746895139790587
+warm,-,NMF,200.0,4.0,2,occ_group,Keahlian menengah,0.6755583438242982
+warm,-,NMF,200.0,4.0,3,occ_group,Keahlian menengah,0.6757464006933652
+warm,-,NMF,200.0,4.0,4,occ_group,Keahlian menengah,0.6724288085229841
+warm,-,NMF,200.0,4.0,0,occ_group,Pelajar/mahasiswa,0.7024276162610199
+warm,-,NMF,200.0,4.0,1,occ_group,Pelajar/mahasiswa,0.7064569711802555
+warm,-,NMF,200.0,4.0,2,occ_group,Pelajar/mahasiswa,0.7053924896012155
+warm,-,NMF,200.0,4.0,3,occ_group,Pelajar/mahasiswa,0.7055113615632893
+warm,-,NMF,200.0,4.0,4,occ_group,Pelajar/mahasiswa,0.7040776205057716
+warm,-,NMF,200.0,4.0,0,occ_group,Tidak bekerja,0.6977623878626561
+warm,-,NMF,200.0,4.0,1,occ_group,Tidak bekerja,0.6981555540378598
+warm,-,NMF,200.0,4.0,2,occ_group,Tidak bekerja,0.6966886000358512
+warm,-,NMF,200.0,4.0,3,occ_group,Tidak bekerja,0.6910621432987385
+warm,-,NMF,200.0,4.0,4,occ_group,Tidak bekerja,0.6968501005409048
+warm,-,NMF,200.0,4.0,0,occ_group,Tidak terklasifikasi,0.6654109490851625
+warm,-,NMF,200.0,4.0,1,occ_group,Tidak terklasifikasi,0.6667931824181953
+warm,-,NMF,200.0,4.0,2,occ_group,Tidak terklasifikasi,0.6656303666690647
+warm,-,NMF,200.0,4.0,3,occ_group,Tidak terklasifikasi,0.6639394051596307
+warm,-,NMF,200.0,4.0,4,occ_group,Tidak terklasifikasi,0.6671151118308856
+warm,-,NMF,200.0,8.0,0,gender,F,0.7119068948936992
+warm,-,NMF,200.0,8.0,1,gender,F,0.7162814565697558
+warm,-,NMF,200.0,8.0,2,gender,F,0.7116442311850358
+warm,-,NMF,200.0,8.0,3,gender,F,0.7150117896994056
+warm,-,NMF,200.0,8.0,4,gender,F,0.7143301286966282
+warm,-,NMF,200.0,8.0,0,gender,M,0.6723903554973505
+warm,-,NMF,200.0,8.0,1,gender,M,0.672228589914828
+warm,-,NMF,200.0,8.0,2,gender,M,0.6728749218565099
+warm,-,NMF,200.0,8.0,3,gender,M,0.670865322138435
+warm,-,NMF,200.0,8.0,4,gender,M,0.672040157851208
+warm,-,NMF,200.0,8.0,0,age_group,Under 18,0.7717407554651118
+warm,-,NMF,200.0,8.0,1,age_group,Under 18,0.7590107276536837
+warm,-,NMF,200.0,8.0,2,age_group,Under 18,0.7637259964899836
+warm,-,NMF,200.0,8.0,3,age_group,Under 18,0.7563914145769879
+warm,-,NMF,200.0,8.0,4,age_group,Under 18,0.7706512797467164
+warm,-,NMF,200.0,8.0,0,age_group,18-24,0.7037883680370711
+warm,-,NMF,200.0,8.0,1,age_group,18-24,0.70628388602231
+warm,-,NMF,200.0,8.0,2,age_group,18-24,0.7060932588440384
+warm,-,NMF,200.0,8.0,3,age_group,18-24,0.7085475365859766
+warm,-,NMF,200.0,8.0,4,age_group,18-24,0.708523086556344
+warm,-,NMF,200.0,8.0,0,age_group,25-34,0.6777818132042324
+warm,-,NMF,200.0,8.0,1,age_group,25-34,0.678781217670935
+warm,-,NMF,200.0,8.0,2,age_group,25-34,0.6784962264343113
+warm,-,NMF,200.0,8.0,3,age_group,25-34,0.6761910098098015
+warm,-,NMF,200.0,8.0,4,age_group,25-34,0.6760880475333976
+warm,-,NMF,200.0,8.0,0,age_group,35-44,0.6698243053614549
+warm,-,NMF,200.0,8.0,1,age_group,35-44,0.668959257709819
+warm,-,NMF,200.0,8.0,2,age_group,35-44,0.6690445648846678
+warm,-,NMF,200.0,8.0,3,age_group,35-44,0.6701011583706104
+warm,-,NMF,200.0,8.0,4,age_group,35-44,0.6708534737093323
+warm,-,NMF,200.0,8.0,0,age_group,45-49,0.6669373611137397
+warm,-,NMF,200.0,8.0,1,age_group,45-49,0.666632167251496
+warm,-,NMF,200.0,8.0,2,age_group,45-49,0.668859926565395
+warm,-,NMF,200.0,8.0,3,age_group,45-49,0.6745140456182794
+warm,-,NMF,200.0,8.0,4,age_group,45-49,0.6654511681158276
+warm,-,NMF,200.0,8.0,0,age_group,50-55,0.6667308818390943
+warm,-,NMF,200.0,8.0,1,age_group,50-55,0.6783721869390354
+warm,-,NMF,200.0,8.0,2,age_group,50-55,0.6686169091528499
+warm,-,NMF,200.0,8.0,3,age_group,50-55,0.6642386504032558
+warm,-,NMF,200.0,8.0,4,age_group,50-55,0.667044458989655
+warm,-,NMF,200.0,8.0,0,age_group,56+,0.6860596425848627
+warm,-,NMF,200.0,8.0,1,age_group,56+,0.6807484958703399
+warm,-,NMF,200.0,8.0,2,age_group,56+,0.677089696747385
+warm,-,NMF,200.0,8.0,3,age_group,56+,0.6667931883850235
+warm,-,NMF,200.0,8.0,4,age_group,56+,0.6872610343742243
+warm,-,NMF,200.0,8.0,0,occ_group,Keahlian tinggi,0.6746898396673899
+warm,-,NMF,200.0,8.0,1,occ_group,Keahlian tinggi,0.6757510259035975
+warm,-,NMF,200.0,8.0,2,occ_group,Keahlian tinggi,0.6744316963433339
+warm,-,NMF,200.0,8.0,3,occ_group,Keahlian tinggi,0.6738495607367805
+warm,-,NMF,200.0,8.0,4,occ_group,Keahlian tinggi,0.6749171194760507
+warm,-,NMF,200.0,8.0,0,occ_group,Keahlian menengah,0.6826146210943387
+warm,-,NMF,200.0,8.0,1,occ_group,Keahlian menengah,0.6819518104666419
+warm,-,NMF,200.0,8.0,2,occ_group,Keahlian menengah,0.6831827425022781
+warm,-,NMF,200.0,8.0,3,occ_group,Keahlian menengah,0.6838158048281464
+warm,-,NMF,200.0,8.0,4,occ_group,Keahlian menengah,0.6798228074384832
+warm,-,NMF,200.0,8.0,0,occ_group,Pelajar/mahasiswa,0.7102736070738722
+warm,-,NMF,200.0,8.0,1,occ_group,Pelajar/mahasiswa,0.7131062170672766
+warm,-,NMF,200.0,8.0,2,occ_group,Pelajar/mahasiswa,0.7129360082223705
+warm,-,NMF,200.0,8.0,3,occ_group,Pelajar/mahasiswa,0.7134143249722358
+warm,-,NMF,200.0,8.0,4,occ_group,Pelajar/mahasiswa,0.7117385090919212
+warm,-,NMF,200.0,8.0,0,occ_group,Tidak bekerja,0.7102101804430753
+warm,-,NMF,200.0,8.0,1,occ_group,Tidak bekerja,0.7094559089718241
+warm,-,NMF,200.0,8.0,2,occ_group,Tidak bekerja,0.7084404949933689
+warm,-,NMF,200.0,8.0,3,occ_group,Tidak bekerja,0.7027991241600807
+warm,-,NMF,200.0,8.0,4,occ_group,Tidak bekerja,0.7100443950327014
+warm,-,NMF,200.0,8.0,0,occ_group,Tidak terklasifikasi,0.6724902156085476
+warm,-,NMF,200.0,8.0,1,occ_group,Tidak terklasifikasi,0.6729057648429096
+warm,-,NMF,200.0,8.0,2,occ_group,Tidak terklasifikasi,0.6725248014417503
+warm,-,NMF,200.0,8.0,3,occ_group,Tidak terklasifikasi,0.6707216727479087
+warm,-,NMF,200.0,8.0,4,occ_group,Tidak terklasifikasi,0.6742037227872536
+warm,-,SVD,20.0,0.0,0,gender,F,0.6943832144916238
+warm,-,SVD,20.0,0.0,1,gender,F,0.6997943173084541
+warm,-,SVD,20.0,0.0,2,gender,F,0.6938424232954037
+warm,-,SVD,20.0,0.0,3,gender,F,0.6965371753676999
+warm,-,SVD,20.0,0.0,4,gender,F,0.6971192850482862
+warm,-,SVD,20.0,0.0,0,gender,M,0.6622765780768299
+warm,-,SVD,20.0,0.0,1,gender,M,0.6615934012170499
+warm,-,SVD,20.0,0.0,2,gender,M,0.661653725544094
+warm,-,SVD,20.0,0.0,3,gender,M,0.6594864617821847
+warm,-,SVD,20.0,0.0,4,gender,M,0.6619326221595428
+warm,-,SVD,20.0,0.0,0,age_group,Under 18,0.7508619357137586
+warm,-,SVD,20.0,0.0,1,age_group,Under 18,0.7291692418362177
+warm,-,SVD,20.0,0.0,2,age_group,Under 18,0.7255803102009931
+warm,-,SVD,20.0,0.0,3,age_group,Under 18,0.7265650976673313
+warm,-,SVD,20.0,0.0,4,age_group,Under 18,0.7351937011530716
+warm,-,SVD,20.0,0.0,0,age_group,18-24,0.6930217605848845
+warm,-,SVD,20.0,0.0,1,age_group,18-24,0.6972109237661175
+warm,-,SVD,20.0,0.0,2,age_group,18-24,0.6924277953607567
+warm,-,SVD,20.0,0.0,3,age_group,18-24,0.6950112381875202
+warm,-,SVD,20.0,0.0,4,age_group,18-24,0.6974605428027292
+warm,-,SVD,20.0,0.0,0,age_group,25-34,0.6688176363626441
+warm,-,SVD,20.0,0.0,1,age_group,25-34,0.6707304339947083
+warm,-,SVD,20.0,0.0,2,age_group,25-34,0.6680055170928135
+warm,-,SVD,20.0,0.0,3,age_group,25-34,0.6667967481781256
+warm,-,SVD,20.0,0.0,4,age_group,25-34,0.6681365405027279
+warm,-,SVD,20.0,0.0,0,age_group,35-44,0.657358006209621
+warm,-,SVD,20.0,0.0,1,age_group,35-44,0.6555498002710642
+warm,-,SVD,20.0,0.0,2,age_group,35-44,0.6585122537175303
+warm,-,SVD,20.0,0.0,3,age_group,35-44,0.6564382129648149
+warm,-,SVD,20.0,0.0,4,age_group,35-44,0.6586935709540199
+warm,-,SVD,20.0,0.0,0,age_group,45-49,0.653093237610567
+warm,-,SVD,20.0,0.0,1,age_group,45-49,0.6505167256693294
+warm,-,SVD,20.0,0.0,2,age_group,45-49,0.6543236429158116
+warm,-,SVD,20.0,0.0,3,age_group,45-49,0.6585258339211025
+warm,-,SVD,20.0,0.0,4,age_group,45-49,0.6518369317917843
+warm,-,SVD,20.0,0.0,0,age_group,50-55,0.6506334865137061
+warm,-,SVD,20.0,0.0,1,age_group,50-55,0.6599173985052308
+warm,-,SVD,20.0,0.0,2,age_group,50-55,0.653051070715513
+warm,-,SVD,20.0,0.0,3,age_group,50-55,0.6472377983591837
+warm,-,SVD,20.0,0.0,4,age_group,50-55,0.6527442092328167
+warm,-,SVD,20.0,0.0,0,age_group,56+,0.6591747489798363
+warm,-,SVD,20.0,0.0,1,age_group,56+,0.6534022246626392
+warm,-,SVD,20.0,0.0,2,age_group,56+,0.6588207843092906
+warm,-,SVD,20.0,0.0,3,age_group,56+,0.6453723222453631
+warm,-,SVD,20.0,0.0,4,age_group,56+,0.6580572924672203
+warm,-,SVD,20.0,0.0,0,occ_group,Keahlian tinggi,0.6651941786024086
+warm,-,SVD,20.0,0.0,1,occ_group,Keahlian tinggi,0.6650200694431094
+warm,-,SVD,20.0,0.0,2,occ_group,Keahlian tinggi,0.6645402292259537
+warm,-,SVD,20.0,0.0,3,occ_group,Keahlian tinggi,0.6642890439461285
+warm,-,SVD,20.0,0.0,4,occ_group,Keahlian tinggi,0.6662958321126692
+warm,-,SVD,20.0,0.0,0,occ_group,Keahlian menengah,0.6655516566145938
+warm,-,SVD,20.0,0.0,1,occ_group,Keahlian menengah,0.6673837074976781
+warm,-,SVD,20.0,0.0,2,occ_group,Keahlian menengah,0.6665528581734561
+warm,-,SVD,20.0,0.0,3,occ_group,Keahlian menengah,0.6677232132049794
+warm,-,SVD,20.0,0.0,4,occ_group,Keahlian menengah,0.6652694934317263
+warm,-,SVD,20.0,0.0,0,occ_group,Pelajar/mahasiswa,0.6978442878023832
+warm,-,SVD,20.0,0.0,1,occ_group,Pelajar/mahasiswa,0.7011703007013315
+warm,-,SVD,20.0,0.0,2,occ_group,Pelajar/mahasiswa,0.6963928895996814
+warm,-,SVD,20.0,0.0,3,occ_group,Pelajar/mahasiswa,0.696554835739186
+warm,-,SVD,20.0,0.0,4,occ_group,Pelajar/mahasiswa,0.6991282827335817
+warm,-,SVD,20.0,0.0,0,occ_group,Tidak bekerja,0.6853083982259689
+warm,-,SVD,20.0,0.0,1,occ_group,Tidak bekerja,0.682411635607159
+warm,-,SVD,20.0,0.0,2,occ_group,Tidak bekerja,0.6808253033532744
+warm,-,SVD,20.0,0.0,3,occ_group,Tidak bekerja,0.6735497527140742
+warm,-,SVD,20.0,0.0,4,occ_group,Tidak bekerja,0.6784783533088569
+warm,-,SVD,20.0,0.0,0,occ_group,Tidak terklasifikasi,0.660224319140918
+warm,-,SVD,20.0,0.0,1,occ_group,Tidak terklasifikasi,0.661848137161597
+warm,-,SVD,20.0,0.0,2,occ_group,Tidak terklasifikasi,0.6602259148514493
+warm,-,SVD,20.0,0.0,3,occ_group,Tidak terklasifikasi,0.6561466336661224
+warm,-,SVD,20.0,0.0,4,occ_group,Tidak terklasifikasi,0.6598800564459393
+warm,-,SVD,20.0,1.0,0,gender,F,0.6961139553316598
+warm,-,SVD,20.0,1.0,1,gender,F,0.7012831843463174
+warm,-,SVD,20.0,1.0,2,gender,F,0.6955258674476297
+warm,-,SVD,20.0,1.0,3,gender,F,0.6978674067526233
+warm,-,SVD,20.0,1.0,4,gender,F,0.6985539676799959
+warm,-,SVD,20.0,1.0,0,gender,M,0.6641628933805056
+warm,-,SVD,20.0,1.0,1,gender,M,0.6625202274120773
+warm,-,SVD,20.0,1.0,2,gender,M,0.663029538417069
+warm,-,SVD,20.0,1.0,3,gender,M,0.6604257272604283
+warm,-,SVD,20.0,1.0,4,gender,M,0.6628348334069174
+warm,-,SVD,20.0,1.0,0,age_group,Under 18,0.7505585146656516
+warm,-,SVD,20.0,1.0,1,age_group,Under 18,0.736150820680421
+warm,-,SVD,20.0,1.0,2,age_group,Under 18,0.7359938434004346
+warm,-,SVD,20.0,1.0,3,age_group,Under 18,0.7319792558664838
+warm,-,SVD,20.0,1.0,4,age_group,Under 18,0.7419195522088872
+warm,-,SVD,20.0,1.0,0,age_group,18-24,0.6919750274354696
+warm,-,SVD,20.0,1.0,1,age_group,18-24,0.6971036558266863
+warm,-,SVD,20.0,1.0,2,age_group,18-24,0.6929142426374306
+warm,-,SVD,20.0,1.0,3,age_group,18-24,0.6953118867322184
+warm,-,SVD,20.0,1.0,4,age_group,18-24,0.6983877368116185
+warm,-,SVD,20.0,1.0,0,age_group,25-34,0.6703590731750622
+warm,-,SVD,20.0,1.0,1,age_group,25-34,0.6705345789338397
+warm,-,SVD,20.0,1.0,2,age_group,25-34,0.6690166029704437
+warm,-,SVD,20.0,1.0,3,age_group,25-34,0.6666165901240798
+warm,-,SVD,20.0,1.0,4,age_group,25-34,0.6682283921967133
+warm,-,SVD,20.0,1.0,0,age_group,35-44,0.6598413582923007
+warm,-,SVD,20.0,1.0,1,age_group,35-44,0.6571427091536151
+warm,-,SVD,20.0,1.0,2,age_group,35-44,0.6594166839709421
+warm,-,SVD,20.0,1.0,3,age_group,35-44,0.6585565753631138
+warm,-,SVD,20.0,1.0,4,age_group,35-44,0.6606689490980729
+warm,-,SVD,20.0,1.0,0,age_group,45-49,0.656608798761306
+warm,-,SVD,20.0,1.0,1,age_group,45-49,0.6528556408311321
+warm,-,SVD,20.0,1.0,2,age_group,45-49,0.6572562879637339
+warm,-,SVD,20.0,1.0,3,age_group,45-49,0.6610359932364096
+warm,-,SVD,20.0,1.0,4,age_group,45-49,0.6547099380061709
+warm,-,SVD,20.0,1.0,0,age_group,50-55,0.6544903521470762
+warm,-,SVD,20.0,1.0,1,age_group,50-55,0.6640725822234846
+warm,-,SVD,20.0,1.0,2,age_group,50-55,0.6552592003005149
+warm,-,SVD,20.0,1.0,3,age_group,50-55,0.6492554825323962
+warm,-,SVD,20.0,1.0,4,age_group,50-55,0.6522184886950112
+warm,-,SVD,20.0,1.0,0,age_group,56+,0.6686724039310048
+warm,-,SVD,20.0,1.0,1,age_group,56+,0.6574719555440758
+warm,-,SVD,20.0,1.0,2,age_group,56+,0.6612425793939232
+warm,-,SVD,20.0,1.0,3,age_group,56+,0.648668083491702
+warm,-,SVD,20.0,1.0,4,age_group,56+,0.6593435995840752
+warm,-,SVD,20.0,1.0,0,occ_group,Keahlian tinggi,0.6665505326201007
+warm,-,SVD,20.0,1.0,1,occ_group,Keahlian tinggi,0.6656380332049561
+warm,-,SVD,20.0,1.0,2,occ_group,Keahlian tinggi,0.6653017356173702
+warm,-,SVD,20.0,1.0,3,occ_group,Keahlian tinggi,0.6644751350378943
+warm,-,SVD,20.0,1.0,4,occ_group,Keahlian tinggi,0.665894247275436
+warm,-,SVD,20.0,1.0,0,occ_group,Keahlian menengah,0.6704069545829916
+warm,-,SVD,20.0,1.0,1,occ_group,Keahlian menengah,0.6678964141327289
+warm,-,SVD,20.0,1.0,2,occ_group,Keahlian menengah,0.6695038428991335
+warm,-,SVD,20.0,1.0,3,occ_group,Keahlian menengah,0.6696313166714549
+warm,-,SVD,20.0,1.0,4,occ_group,Keahlian menengah,0.6682629765479553
+warm,-,SVD,20.0,1.0,0,occ_group,Pelajar/mahasiswa,0.6973649024504939
+warm,-,SVD,20.0,1.0,1,occ_group,Pelajar/mahasiswa,0.7016633943995031
+warm,-,SVD,20.0,1.0,2,occ_group,Pelajar/mahasiswa,0.6980252274953547
+warm,-,SVD,20.0,1.0,3,occ_group,Pelajar/mahasiswa,0.69746885408306
+warm,-,SVD,20.0,1.0,4,occ_group,Pelajar/mahasiswa,0.7009976589497887
+warm,-,SVD,20.0,1.0,0,occ_group,Tidak bekerja,0.687864594214324
+warm,-,SVD,20.0,1.0,1,occ_group,Tidak bekerja,0.6857910656060245
+warm,-,SVD,20.0,1.0,2,occ_group,Tidak bekerja,0.6860823667850855
+warm,-,SVD,20.0,1.0,3,occ_group,Tidak bekerja,0.6775299321895356
+warm,-,SVD,20.0,1.0,4,occ_group,Tidak bekerja,0.6837516178218026
+warm,-,SVD,20.0,1.0,0,occ_group,Tidak terklasifikasi,0.6633728186568858
+warm,-,SVD,20.0,1.0,1,occ_group,Tidak terklasifikasi,0.6645554757266687
+warm,-,SVD,20.0,1.0,2,occ_group,Tidak terklasifikasi,0.6616621558683207
+warm,-,SVD,20.0,1.0,3,occ_group,Tidak terklasifikasi,0.6585042230729993
+warm,-,SVD,20.0,1.0,4,occ_group,Tidak terklasifikasi,0.6620799403431805
+warm,-,SVD,20.0,2.0,0,gender,F,0.6999567684789675
+warm,-,SVD,20.0,2.0,1,gender,F,0.7040431358806923
+warm,-,SVD,20.0,2.0,2,gender,F,0.69924710174446
+warm,-,SVD,20.0,2.0,3,gender,F,0.7010104295070705
+warm,-,SVD,20.0,2.0,4,gender,F,0.7023787933545372
+warm,-,SVD,20.0,2.0,0,gender,M,0.6661406863209598
+warm,-,SVD,20.0,2.0,1,gender,M,0.6639857498581337
+warm,-,SVD,20.0,2.0,2,gender,M,0.665197420624858
+warm,-,SVD,20.0,2.0,3,gender,M,0.6627189042440628
+warm,-,SVD,20.0,2.0,4,gender,M,0.6652812039306022
+warm,-,SVD,20.0,2.0,0,age_group,Under 18,0.7541288261204876
+warm,-,SVD,20.0,2.0,1,age_group,Under 18,0.7400649443663063
+warm,-,SVD,20.0,2.0,2,age_group,Under 18,0.7466587934229569
+warm,-,SVD,20.0,2.0,3,age_group,Under 18,0.7406610531592809
+warm,-,SVD,20.0,2.0,4,age_group,Under 18,0.746691177310275
+warm,-,SVD,20.0,2.0,0,age_group,18-24,0.6944715609100901
+warm,-,SVD,20.0,2.0,1,age_group,18-24,0.6983762574033021
+warm,-,SVD,20.0,2.0,2,age_group,18-24,0.6966956172103902
+warm,-,SVD,20.0,2.0,3,age_group,18-24,0.6979429775705959
+warm,-,SVD,20.0,2.0,4,age_group,18-24,0.7011375279884031
+warm,-,SVD,20.0,2.0,0,age_group,25-34,0.6722499506812285
+warm,-,SVD,20.0,2.0,1,age_group,25-34,0.6716150120420963
+warm,-,SVD,20.0,2.0,2,age_group,25-34,0.6708535980739521
+warm,-,SVD,20.0,2.0,3,age_group,25-34,0.6685224943373553
+warm,-,SVD,20.0,2.0,4,age_group,25-34,0.670146737680197
+warm,-,SVD,20.0,2.0,0,age_group,35-44,0.6619720553530041
+warm,-,SVD,20.0,2.0,1,age_group,35-44,0.6591090817793994
+warm,-,SVD,20.0,2.0,2,age_group,35-44,0.6608984752689049
+warm,-,SVD,20.0,2.0,3,age_group,35-44,0.6607708649155676
+warm,-,SVD,20.0,2.0,4,age_group,35-44,0.6633725381950756
+warm,-,SVD,20.0,2.0,0,age_group,45-49,0.6589390406180304
+warm,-,SVD,20.0,2.0,1,age_group,45-49,0.6554229505195152
+warm,-,SVD,20.0,2.0,2,age_group,45-49,0.6594310115954468
+warm,-,SVD,20.0,2.0,3,age_group,45-49,0.663490061505851
+warm,-,SVD,20.0,2.0,4,age_group,45-49,0.6578147807190761
+warm,-,SVD,20.0,2.0,0,age_group,50-55,0.6583905117533742
+warm,-,SVD,20.0,2.0,1,age_group,50-55,0.6661990867773335
+warm,-,SVD,20.0,2.0,2,age_group,50-55,0.6588379856757853
+warm,-,SVD,20.0,2.0,3,age_group,50-55,0.6523473266690477
+warm,-,SVD,20.0,2.0,4,age_group,50-55,0.6567024980892086
+warm,-,SVD,20.0,2.0,0,age_group,56+,0.6746624431298629
+warm,-,SVD,20.0,2.0,1,age_group,56+,0.6640855924809791
+warm,-,SVD,20.0,2.0,2,age_group,56+,0.663918962086426
+warm,-,SVD,20.0,2.0,3,age_group,56+,0.6528068911181754
+warm,-,SVD,20.0,2.0,4,age_group,56+,0.6663636086554567
+warm,-,SVD,20.0,2.0,0,occ_group,Keahlian tinggi,0.6682653330637276
+warm,-,SVD,20.0,2.0,1,occ_group,Keahlian tinggi,0.6669732400215975
+warm,-,SVD,20.0,2.0,2,occ_group,Keahlian tinggi,0.667000787107788
+warm,-,SVD,20.0,2.0,3,occ_group,Keahlian tinggi,0.6658090367153867
+warm,-,SVD,20.0,2.0,4,occ_group,Keahlian tinggi,0.6678162319375492
+warm,-,SVD,20.0,2.0,0,occ_group,Keahlian menengah,0.6731323130355126
+warm,-,SVD,20.0,2.0,1,occ_group,Keahlian menengah,0.6702955480589566
+warm,-,SVD,20.0,2.0,2,occ_group,Keahlian menengah,0.6727664338485861
+warm,-,SVD,20.0,2.0,3,occ_group,Keahlian menengah,0.6731064452573318
+warm,-,SVD,20.0,2.0,4,occ_group,Keahlian menengah,0.6721570149641293
+warm,-,SVD,20.0,2.0,0,occ_group,Pelajar/mahasiswa,0.6999853324343926
+warm,-,SVD,20.0,2.0,1,occ_group,Pelajar/mahasiswa,0.703522766911245
+warm,-,SVD,20.0,2.0,2,occ_group,Pelajar/mahasiswa,0.7020044793019865
+warm,-,SVD,20.0,2.0,3,occ_group,Pelajar/mahasiswa,0.702018692352504
+warm,-,SVD,20.0,2.0,4,occ_group,Pelajar/mahasiswa,0.7035503107007149
+warm,-,SVD,20.0,2.0,0,occ_group,Tidak bekerja,0.6977156668066196
+warm,-,SVD,20.0,2.0,1,occ_group,Tidak bekerja,0.6931995816704266
+warm,-,SVD,20.0,2.0,2,occ_group,Tidak bekerja,0.693836017807123
+warm,-,SVD,20.0,2.0,3,occ_group,Tidak bekerja,0.6853232582846471
+warm,-,SVD,20.0,2.0,4,occ_group,Tidak bekerja,0.6941957867109353
+warm,-,SVD,20.0,2.0,0,occ_group,Tidak terklasifikasi,0.6658724997290969
+warm,-,SVD,20.0,2.0,1,occ_group,Tidak terklasifikasi,0.6658933146655606
+warm,-,SVD,20.0,2.0,2,occ_group,Tidak terklasifikasi,0.6637808363852336
+warm,-,SVD,20.0,2.0,3,occ_group,Tidak terklasifikasi,0.6607610051658779
+warm,-,SVD,20.0,2.0,4,occ_group,Tidak terklasifikasi,0.6651055712383731
+warm,-,SVD,20.0,4.0,0,gender,F,0.7028745723038826
+warm,-,SVD,20.0,4.0,1,gender,F,0.7069057955764025
+warm,-,SVD,20.0,4.0,2,gender,F,0.702769536338777
+warm,-,SVD,20.0,4.0,3,gender,F,0.7046319261901458
+warm,-,SVD,20.0,4.0,4,gender,F,0.7056131260913541
+warm,-,SVD,20.0,4.0,0,gender,M,0.6681811354120845
+warm,-,SVD,20.0,4.0,1,gender,M,0.6660645765043016
+warm,-,SVD,20.0,4.0,2,gender,M,0.6675289448281716
+warm,-,SVD,20.0,4.0,3,gender,M,0.666156593365264
+warm,-,SVD,20.0,4.0,4,gender,M,0.6682391778183595
+warm,-,SVD,20.0,4.0,0,age_group,Under 18,0.7589546116688095
+warm,-,SVD,20.0,4.0,1,age_group,Under 18,0.7467403951627503
+warm,-,SVD,20.0,4.0,2,age_group,Under 18,0.7536482977425218
+warm,-,SVD,20.0,4.0,3,age_group,Under 18,0.7481340893971343
+warm,-,SVD,20.0,4.0,4,age_group,Under 18,0.7575467971971059
+warm,-,SVD,20.0,4.0,0,age_group,18-24,0.6967498636042445
+warm,-,SVD,20.0,4.0,1,age_group,18-24,0.7002477809451274
+warm,-,SVD,20.0,4.0,2,age_group,18-24,0.6997564194894834
+warm,-,SVD,20.0,4.0,3,age_group,18-24,0.7018258868669736
+warm,-,SVD,20.0,4.0,4,age_group,18-24,0.7045135042558328
+warm,-,SVD,20.0,4.0,0,age_group,25-34,0.6741519666156139
+warm,-,SVD,20.0,4.0,1,age_group,25-34,0.6733015023932786
+warm,-,SVD,20.0,4.0,2,age_group,25-34,0.6731147465104274
+warm,-,SVD,20.0,4.0,3,age_group,25-34,0.6714843871786119
+warm,-,SVD,20.0,4.0,4,age_group,25-34,0.6720943584086503
+warm,-,SVD,20.0,4.0,0,age_group,35-44,0.6637663627360446
+warm,-,SVD,20.0,4.0,1,age_group,35-44,0.6611159214248213
+warm,-,SVD,20.0,4.0,2,age_group,35-44,0.6630727390317513
+warm,-,SVD,20.0,4.0,3,age_group,35-44,0.6639944963638325
+warm,-,SVD,20.0,4.0,4,age_group,35-44,0.6661526516589701
+warm,-,SVD,20.0,4.0,0,age_group,45-49,0.6620522469663894
+warm,-,SVD,20.0,4.0,1,age_group,45-49,0.6585444514068297
+warm,-,SVD,20.0,4.0,2,age_group,45-49,0.6618594833755728
+warm,-,SVD,20.0,4.0,3,age_group,45-49,0.6667071303691345
+warm,-,SVD,20.0,4.0,4,age_group,45-49,0.6613720877402041
+warm,-,SVD,20.0,4.0,0,age_group,50-55,0.6619968661680954
+warm,-,SVD,20.0,4.0,1,age_group,50-55,0.6696679702265254
+warm,-,SVD,20.0,4.0,2,age_group,50-55,0.6621919467304309
+warm,-,SVD,20.0,4.0,3,age_group,50-55,0.6558308680264285
+warm,-,SVD,20.0,4.0,4,age_group,50-55,0.660363181187066
+warm,-,SVD,20.0,4.0,0,age_group,56+,0.6766271995472055
+warm,-,SVD,20.0,4.0,1,age_group,56+,0.6684115809385401
+warm,-,SVD,20.0,4.0,2,age_group,56+,0.6664980448075718
+warm,-,SVD,20.0,4.0,3,age_group,56+,0.6588323041721262
+warm,-,SVD,20.0,4.0,4,age_group,56+,0.6722318428009584
+warm,-,SVD,20.0,4.0,0,occ_group,Keahlian tinggi,0.6699523399097059
+warm,-,SVD,20.0,4.0,1,occ_group,Keahlian tinggi,0.6688012610836671
+warm,-,SVD,20.0,4.0,2,occ_group,Keahlian tinggi,0.6689295058772503
+warm,-,SVD,20.0,4.0,3,occ_group,Keahlian tinggi,0.6684461446600286
+warm,-,SVD,20.0,4.0,4,occ_group,Keahlian tinggi,0.6699113090834269
+warm,-,SVD,20.0,4.0,0,occ_group,Keahlian menengah,0.6760041774248142
+warm,-,SVD,20.0,4.0,1,occ_group,Keahlian menengah,0.6736837628942974
+warm,-,SVD,20.0,4.0,2,occ_group,Keahlian menengah,0.6760800450427749
+warm,-,SVD,20.0,4.0,3,occ_group,Keahlian menengah,0.677239847275483
+warm,-,SVD,20.0,4.0,4,occ_group,Keahlian menengah,0.6755418277755223
+warm,-,SVD,20.0,4.0,0,occ_group,Pelajar/mahasiswa,0.7032277650756994
+warm,-,SVD,20.0,4.0,1,occ_group,Pelajar/mahasiswa,0.7058377482993012
+warm,-,SVD,20.0,4.0,2,occ_group,Pelajar/mahasiswa,0.7055711386982038
+warm,-,SVD,20.0,4.0,3,occ_group,Pelajar/mahasiswa,0.7065008147598472
+warm,-,SVD,20.0,4.0,4,occ_group,Pelajar/mahasiswa,0.7077734155399988
+warm,-,SVD,20.0,4.0,0,occ_group,Tidak bekerja,0.7026171072175383
+warm,-,SVD,20.0,4.0,1,occ_group,Tidak bekerja,0.6988738040149407
+warm,-,SVD,20.0,4.0,2,occ_group,Tidak bekerja,0.7005248809555367
+warm,-,SVD,20.0,4.0,3,occ_group,Tidak bekerja,0.692540145615585
+warm,-,SVD,20.0,4.0,4,occ_group,Tidak bekerja,0.7009535433965716
+warm,-,SVD,20.0,4.0,0,occ_group,Tidak terklasifikasi,0.667911232320009
+warm,-,SVD,20.0,4.0,1,occ_group,Tidak terklasifikasi,0.6679020497699436
+warm,-,SVD,20.0,4.0,2,occ_group,Tidak terklasifikasi,0.6662228153069502
+warm,-,SVD,20.0,4.0,3,occ_group,Tidak terklasifikasi,0.6645457869368065
+warm,-,SVD,20.0,4.0,4,occ_group,Tidak terklasifikasi,0.668702306074713
+warm,-,SVD,20.0,8.0,0,gender,F,0.7070257378425028
+warm,-,SVD,20.0,8.0,1,gender,F,0.7108164876478062
+warm,-,SVD,20.0,8.0,2,gender,F,0.7066433461227386
+warm,-,SVD,20.0,8.0,3,gender,F,0.709152177486728
+warm,-,SVD,20.0,8.0,4,gender,F,0.7099110656855246
+warm,-,SVD,20.0,8.0,0,gender,M,0.6707335410650965
+warm,-,SVD,20.0,8.0,1,gender,M,0.6702693132917149
+warm,-,SVD,20.0,8.0,2,gender,M,0.6709335970598644
+warm,-,SVD,20.0,8.0,3,gender,M,0.6697206126323737
+warm,-,SVD,20.0,8.0,4,gender,M,0.6710518196643098
+warm,-,SVD,20.0,8.0,0,age_group,Under 18,0.7706571708081565
+warm,-,SVD,20.0,8.0,1,age_group,Under 18,0.7555074617209436
+warm,-,SVD,20.0,8.0,2,age_group,Under 18,0.7591975097654324
+warm,-,SVD,20.0,8.0,3,age_group,Under 18,0.7532147404030943
+warm,-,SVD,20.0,8.0,4,age_group,Under 18,0.7688735240524053
+warm,-,SVD,20.0,8.0,0,age_group,18-24,0.6998657342409885
+warm,-,SVD,20.0,8.0,1,age_group,18-24,0.7041508207095626
+warm,-,SVD,20.0,8.0,2,age_group,18-24,0.7039061757065448
+warm,-,SVD,20.0,8.0,3,age_group,18-24,0.7058210766322784
+warm,-,SVD,20.0,8.0,4,age_group,18-24,0.7071647345978692
+warm,-,SVD,20.0,8.0,0,age_group,25-34,0.675960578733576
+warm,-,SVD,20.0,8.0,1,age_group,25-34,0.676357412524697
+warm,-,SVD,20.0,8.0,2,age_group,25-34,0.6757620722909214
+warm,-,SVD,20.0,8.0,3,age_group,25-34,0.6742352374130224
+warm,-,SVD,20.0,8.0,4,age_group,25-34,0.6742454846771258
+warm,-,SVD,20.0,8.0,0,age_group,35-44,0.6664484877114731
+warm,-,SVD,20.0,8.0,1,age_group,35-44,0.6650657235151065
+warm,-,SVD,20.0,8.0,2,age_group,35-44,0.6664334182229719
+warm,-,SVD,20.0,8.0,3,age_group,35-44,0.6682145304455517
+warm,-,SVD,20.0,8.0,4,age_group,35-44,0.6692554716236492
+warm,-,SVD,20.0,8.0,0,age_group,45-49,0.666097798684707
+warm,-,SVD,20.0,8.0,1,age_group,45-49,0.6639958749913801
+warm,-,SVD,20.0,8.0,2,age_group,45-49,0.6665979194586936
+warm,-,SVD,20.0,8.0,3,age_group,45-49,0.6721069963205837
+warm,-,SVD,20.0,8.0,4,age_group,45-49,0.6655546604265773
+warm,-,SVD,20.0,8.0,0,age_group,50-55,0.6658858464676084
+warm,-,SVD,20.0,8.0,1,age_group,50-55,0.6757867230495331
+warm,-,SVD,20.0,8.0,2,age_group,50-55,0.6661850425582105
+warm,-,SVD,20.0,8.0,3,age_group,50-55,0.661353359141293
+warm,-,SVD,20.0,8.0,4,age_group,50-55,0.6647463710994082
+warm,-,SVD,20.0,8.0,0,age_group,56+,0.6814161519813203
+warm,-,SVD,20.0,8.0,1,age_group,56+,0.6757049899907699
+warm,-,SVD,20.0,8.0,2,age_group,56+,0.671824820650246
+warm,-,SVD,20.0,8.0,3,age_group,56+,0.6626812410259065
+warm,-,SVD,20.0,8.0,4,age_group,56+,0.6786982699925844
+warm,-,SVD,20.0,8.0,0,occ_group,Keahlian tinggi,0.6721595113438247
+warm,-,SVD,20.0,8.0,1,occ_group,Keahlian tinggi,0.6722591807719442
+warm,-,SVD,20.0,8.0,2,occ_group,Keahlian tinggi,0.671670015137987
+warm,-,SVD,20.0,8.0,3,occ_group,Keahlian tinggi,0.6717335956560542
+warm,-,SVD,20.0,8.0,4,occ_group,Keahlian tinggi,0.6722960128467392
+warm,-,SVD,20.0,8.0,0,occ_group,Keahlian menengah,0.6797194778312735
+warm,-,SVD,20.0,8.0,1,occ_group,Keahlian menengah,0.6797936928619656
+warm,-,SVD,20.0,8.0,2,occ_group,Keahlian menengah,0.6803381300754242
+warm,-,SVD,20.0,8.0,3,occ_group,Keahlian menengah,0.6816610697717816
+warm,-,SVD,20.0,8.0,4,occ_group,Keahlian menengah,0.6795259304035377
+warm,-,SVD,20.0,8.0,0,occ_group,Pelajar/mahasiswa,0.7075442585958721
+warm,-,SVD,20.0,8.0,1,occ_group,Pelajar/mahasiswa,0.7098101112140363
+warm,-,SVD,20.0,8.0,2,occ_group,Pelajar/mahasiswa,0.7097534026699728
+warm,-,SVD,20.0,8.0,3,occ_group,Pelajar/mahasiswa,0.7109692446119653
+warm,-,SVD,20.0,8.0,4,occ_group,Pelajar/mahasiswa,0.7103487952524206
+warm,-,SVD,20.0,8.0,0,occ_group,Tidak bekerja,0.7089341073617452
+warm,-,SVD,20.0,8.0,1,occ_group,Tidak bekerja,0.707683916562426
+warm,-,SVD,20.0,8.0,2,occ_group,Tidak bekerja,0.7064622978025249
+warm,-,SVD,20.0,8.0,3,occ_group,Tidak bekerja,0.6993700206927308
+warm,-,SVD,20.0,8.0,4,occ_group,Tidak bekerja,0.7099576018548074
+warm,-,SVD,20.0,8.0,0,occ_group,Tidak terklasifikasi,0.670530132906445
+warm,-,SVD,20.0,8.0,1,occ_group,Tidak terklasifikasi,0.6717539476432024
+warm,-,SVD,20.0,8.0,2,occ_group,Tidak terklasifikasi,0.6703875298878289
+warm,-,SVD,20.0,8.0,3,occ_group,Tidak terklasifikasi,0.6681457019192415
+warm,-,SVD,20.0,8.0,4,occ_group,Tidak terklasifikasi,0.6728544169625142
+warm,-,BaselineOnly,,,0,gender,F,0.7390184241994644
+warm,-,BaselineOnly,,,1,gender,F,0.7421362896787218
+warm,-,BaselineOnly,,,2,gender,F,0.7393225814596868
+warm,-,BaselineOnly,,,3,gender,F,0.7399204280793377
+warm,-,BaselineOnly,,,4,gender,F,0.7429946341326509
+warm,-,BaselineOnly,,,0,gender,M,0.7126502052580459
+warm,-,BaselineOnly,,,1,gender,M,0.712220727972947
+warm,-,BaselineOnly,,,2,gender,M,0.7126367708737059
+warm,-,BaselineOnly,,,3,gender,M,0.7115693535190236
+warm,-,BaselineOnly,,,4,gender,M,0.7126501870437527
+warm,-,BaselineOnly,,,0,age_group,Under 18,0.8305326837938583
+warm,-,BaselineOnly,,,1,age_group,Under 18,0.8087076344633001
+warm,-,BaselineOnly,,,2,age_group,Under 18,0.8101013678039117
+warm,-,BaselineOnly,,,3,age_group,Under 18,0.805835538008668
+warm,-,BaselineOnly,,,4,age_group,Under 18,0.818771922483921
+warm,-,BaselineOnly,,,0,age_group,18-24,0.7521958989557364
+warm,-,BaselineOnly,,,1,age_group,18-24,0.7546560838878065
+warm,-,BaselineOnly,,,2,age_group,18-24,0.7525844152977768
+warm,-,BaselineOnly,,,3,age_group,18-24,0.7567779965154657
+warm,-,BaselineOnly,,,4,age_group,18-24,0.7563909030001446
+warm,-,BaselineOnly,,,0,age_group,25-34,0.7195222786087271
+warm,-,BaselineOnly,,,1,age_group,25-34,0.7206281319057767
+warm,-,BaselineOnly,,,2,age_group,25-34,0.7200950088983971
+warm,-,BaselineOnly,,,3,age_group,25-34,0.7176293777504674
+warm,-,BaselineOnly,,,4,age_group,25-34,0.7193147869750507
+warm,-,BaselineOnly,,,0,age_group,35-44,0.6997953302801398
+warm,-,BaselineOnly,,,1,age_group,35-44,0.6985800919327563
+warm,-,BaselineOnly,,,2,age_group,35-44,0.7000753234549543
+warm,-,BaselineOnly,,,3,age_group,35-44,0.6987686145916461
+warm,-,BaselineOnly,,,4,age_group,35-44,0.699759694615509
+warm,-,BaselineOnly,,,0,age_group,45-49,0.6932238152014565
+warm,-,BaselineOnly,,,1,age_group,45-49,0.6915182606726286
+warm,-,BaselineOnly,,,2,age_group,45-49,0.6953118988830904
+warm,-,BaselineOnly,,,3,age_group,45-49,0.7006345678816214
+warm,-,BaselineOnly,,,4,age_group,45-49,0.6943132393253275
+warm,-,BaselineOnly,,,0,age_group,50-55,0.6888041067021314
+warm,-,BaselineOnly,,,1,age_group,50-55,0.6961984775624555
+warm,-,BaselineOnly,,,2,age_group,50-55,0.691942302743264
+warm,-,BaselineOnly,,,3,age_group,50-55,0.6867789497701773
+warm,-,BaselineOnly,,,4,age_group,50-55,0.6933890816896957
+warm,-,BaselineOnly,,,0,age_group,56+,0.6931863680649084
+warm,-,BaselineOnly,,,1,age_group,56+,0.6928022263459993
+warm,-,BaselineOnly,,,2,age_group,56+,0.6890991514246857
+warm,-,BaselineOnly,,,3,age_group,56+,0.6850205446358848
+warm,-,BaselineOnly,,,4,age_group,56+,0.6975166459183499
+warm,-,BaselineOnly,,,0,occ_group,Keahlian tinggi,0.712895432568974
+warm,-,BaselineOnly,,,1,occ_group,Keahlian tinggi,0.7135365947644516
+warm,-,BaselineOnly,,,2,occ_group,Keahlian tinggi,0.7125420715984107
+warm,-,BaselineOnly,,,3,occ_group,Keahlian tinggi,0.7122519291921428
+warm,-,BaselineOnly,,,4,occ_group,Keahlian tinggi,0.7144767183123898
+warm,-,BaselineOnly,,,0,occ_group,Keahlian menengah,0.7102601186091969
+warm,-,BaselineOnly,,,1,occ_group,Keahlian menengah,0.7086342608687186
+warm,-,BaselineOnly,,,2,occ_group,Keahlian menengah,0.7095101315706615
+warm,-,BaselineOnly,,,3,occ_group,Keahlian menengah,0.709556259882215
+warm,-,BaselineOnly,,,4,occ_group,Keahlian menengah,0.711863155204114
+warm,-,BaselineOnly,,,0,occ_group,Pelajar/mahasiswa,0.75881098990363
+warm,-,BaselineOnly,,,1,occ_group,Pelajar/mahasiswa,0.7603556649760362
+warm,-,BaselineOnly,,,2,occ_group,Pelajar/mahasiswa,0.759233784849218
+warm,-,BaselineOnly,,,3,occ_group,Pelajar/mahasiswa,0.7594566734903133
+warm,-,BaselineOnly,,,4,occ_group,Pelajar/mahasiswa,0.7554814496836484
+warm,-,BaselineOnly,,,0,occ_group,Tidak bekerja,0.7294220023317071
+warm,-,BaselineOnly,,,1,occ_group,Tidak bekerja,0.7288242295807918
+warm,-,BaselineOnly,,,2,occ_group,Tidak bekerja,0.7356375923667344
+warm,-,BaselineOnly,,,3,occ_group,Tidak bekerja,0.7276376668979658
+warm,-,BaselineOnly,,,4,occ_group,Tidak bekerja,0.7285300831585361
+warm,-,BaselineOnly,,,0,occ_group,Tidak terklasifikasi,0.70625118059051
+warm,-,BaselineOnly,,,1,occ_group,Tidak terklasifikasi,0.7067213110485426
+warm,-,BaselineOnly,,,2,occ_group,Tidak terklasifikasi,0.7062766957054634
+warm,-,BaselineOnly,,,3,occ_group,Tidak terklasifikasi,0.7049530064481757
+warm,-,BaselineOnly,,,4,occ_group,Tidak terklasifikasi,0.7091725864768725

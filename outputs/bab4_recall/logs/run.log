@@ -1,0 +1,17 @@
+recall Bab 4 | only=['W1', 'W2', 'W3', 'W4', 'W5'] skip_rerun=False folds=None
+== W3 rerun BaselineOnly (satu-satunya pelatihan)
+  fold 0: warm MAE 0.7192 DPg 0.0134 P@10 0.0517 | cold MAE 0.7870 DPg 0.0086 P@10 0.1749
+  fold 1: warm MAE 0.7196 DPg 0.0141 P@10 0.0525 | cold MAE 0.7762 DPg 0.0032 P@10 0.1747
+  fold 2: warm MAE 0.7192 DPg 0.0123 P@10 0.0492 | cold MAE 0.7786 DPg 0.0180 P@10 0.1876
+  fold 3: warm MAE 0.7185 DPg 0.0138 P@10 0.0478 | cold MAE 0.7779 DPg 0.0121 P@10 0.1918
+  fold 4: warm MAE 0.7201 DPg 0.0103 P@10 0.0571 | cold MAE 0.7819 DPg 0.0097 P@10 0.1727
+  W3 pemeriksaan kewarasan: LULUS (190/190 lulus, maks |selisih| 0.00e+00)
+== W1 pergroup
+  W1: 76 record model, 2 record baseline; cek (a) vs aggregate: 228/228 lulus (maks selisih 0.00e+00); maks selisih gap hitung ulang vs tersimpan 0.00e+00
+== W2 dp_test (F1-DeltaDP)
+  W2: 2/6 signifikan setelah Holm; SVD lebih timpang: ['warm|dp_g', 'cold|dp_u']; NMF lebih timpang: []
+== W4 kombinasi 1/2/3 vs baseline
+  W4: 18 berkas gambar, baseline = W3 rerun (lulus pemeriksaan kewarasan)
+== W5 verifikasi Bab 4
+  W5: 21 butir; tidak cocok: []
+berkas terlindungi tidak berubah: True (765 berkas)
