@@ -16,7 +16,12 @@ Evaluasi memakai validasi silang 5-*fold* pada dua jalur:
 - **pengguna lama**: pengguna yang sudah memiliki riwayat rating di data latih;
 - **pengguna baru**: pengguna yang diprediksi lewat *fold-in*.
 
-Prediktor *baseline* (`BaselineOnly`) dipakai sebagai pembanding.
+Buku TA menyusun hasil dalam tiga skenario:
+1. SVD dan NMF tanpa masukan demografis (α = 0; Hipotesis Pertama);
+2. SVD dan NMF dengan masukan demografis (α > 0, skema pengodean, atribut tunggal dan gabungan, representasi laten);
+3. *trade-off* akurasi dan keadilan serta indeks ekor (*front* Pareto, korelasi Spearman parsial, *Pickands Estimator*; Hipotesis Kedua).
+
+Prediktor *baseline* (`BaselineOnly`) tetap dijalankan per *fold* (W3) dan hasilnya tersimpan di repositori, tetapi tidak dibahas di buku sejak revisi 14 Des 2026 (Lampiran B buku, deviasi 3 dan 19).
 
 | Komponen | Isi |
 |---|---|
@@ -60,7 +65,7 @@ Prediktor *baseline* (`BaselineOnly`) dipakai sebagai pembanding.
 │   ├── w4_kombinasi.py                  # W4: atribut tunggal dan gabungan pengguna baru
 │   ├── w5_verifikasi.py                 # W5: verifikasi angka Bab 4 terhadap JSON
 │   ├── w6_h2_test.py                    # W6: uji Hipotesis Kedua per fold (deviasi 33)
-│   ├── w7_gambar_revisi.py              # W7: Gambar 4.2–4.7
+│   ├── w7_gambar_revisi.py              # W7: Gambar 4.2–4.7 (opsi --tanpa-baseline untuk versi buku)
 │   ├── w8_gambar_id.py                  # W8: Gambar 4.1 dan 4.8 berlabel Indonesia
 │   └── __init__.py, io_utils.py, style.py
 ├── outputs/
@@ -118,7 +123,7 @@ Jalankan semua perintah dari akar repositori.
 | 1. Penalaan, 700 sel eksperimen, dan analisis | Jalankan notebook dengan `STAGE = "all"`. Bagian analisis di akhir notebook menulis `outputs/hasil_running_opsiC_v3.json` | Sekitar 16 jam (penalaan 1,5 jam, 700 sel 14,7 jam, analisis 2,5 menit) |
 | 1a. Analisis saja | Jalankan notebook dengan `STAGE = "analysis"`. Notebook memakai cache di `outputs/cache_v3.3/` tanpa pelatihan | Sekitar 2,5 menit |
 | 2. Analisis Bab 4 | `python -m recall.run_bab4_recall --skip-rerun` | Beberapa menit |
-| 3. Uji Hipotesis Kedua dan gambar | `python -m recall.w6_h2_test`, `python -m recall.w7_gambar_revisi`, `python -m recall.w8_gambar_id` | Kurang dari 1 menit |
+| 3. Uji Hipotesis Kedua dan gambar | `python -m recall.w6_h2_test`, `python -m recall.w7_gambar_revisi --tanpa-baseline`, `python -m recall.w8_gambar_id` | Kurang dari 1 menit |
 
 Catatan:
 - Nilai `STAGE` lain (`"tuning"`, `"control"`, `"baseline"`, `"k50"`, `"k10_20"`, `"k100"`, `"k200"`, `"ablation"`, atau daftar tahap) menjalankan tahap tertentu saja. Sel yang sudah ada di cache tidak dilatih ulang.
@@ -136,14 +141,16 @@ Catatan:
 | Tabel 4.1 | MAE, RMSE, P@10 pengguna lama dan baru | JSON utama; diverifikasi di `outputs/bab4_recall/05_verifikasi_bab4/` |
 | Tabel 4.2 | MAE per kelompok demografis | `outputs/bab4_recall/01_pergroup/` |
 | Tabel 4.3 | Selisih kesenjangan SVD dan NMF (Hipotesis Pertama, F1) | JSON utama, `analysis.h1` |
-| Tabel 4.4 | ΔDP dan uji selisihnya (F1-ΔDP) | `outputs/bab4_recall/02_dp_test/dp_test.json`; ΔDP *baseline* di `03_baseline_rerun/` |
-| Tabel 4.5 | Faktorisasi dibandingkan prediktor *baseline* | `outputs/bab4_recall/03_baseline_rerun/` |
-| Tabel 4.7, Gambar 4.3–4.7 | Atribut tunggal dan gabungan pengguna baru | `outputs/bab4_recall/04_kombinasi/`, `07_gambar_revisi/` |
+| Tabel 4.4 | ΔDP dan uji selisihnya (F1-ΔDP) | `outputs/bab4_recall/02_dp_test/dp_test.json` |
+| Tabel 4.5 | Indikator representasi laten | JSON utama |
+| Tabel 4.6, Gambar 4.3–4.7 | Profil lengkap terhadap *Default*; atribut tunggal dan gabungan pengguna baru | JSON utama; `outputs/bab4_recall/04_kombinasi/` (data), `09_gambar_tanpa_baseline/` (gambar) |
 | Gambar 4.1 | Kesenjangan terhadap α | `outputs/bab4_recall/08_gambar_id/R_disparitas_alpha_full.png` |
-| Gambar 4.2 | Perbandingan skema pengodean pengguna lama | `outputs/bab4_recall/07_gambar_revisi/R_warm_encoding.png` |
-| Tabel 4.8, Gambar 4.8 | *Front* Pareto | JSON utama, `analysis.pareto`; `08_gambar_id/R_pareto_full.png` |
-| Tabel 4.9 | Korelasi parsial per *fold* (Hipotesis Kedua) | `outputs/bab4_recall/06_h2_test/h2_test.json` dan `.csv` |
-| Tabel 4.10–4.11, Gambar 4.9 | Indeks ekor dan diagnostik EVT | JSON utama, `analysis.evt` dan `analysis.evt_precision` |
+| Gambar 4.2 | Perbandingan skema pengodean pengguna lama | `outputs/bab4_recall/09_gambar_tanpa_baseline/R_warm_encoding.png` |
+| Tabel 4.7, Gambar 4.8 | *Front* Pareto | JSON utama, `analysis.pareto`; `08_gambar_id/R_pareto_full.png` |
+| Tabel 4.8 | Korelasi parsial per *fold* (Hipotesis Kedua) | `outputs/bab4_recall/06_h2_test/h2_test.json` dan `.csv` |
+| Tabel 4.9–4.10, Gambar 4.9 | Indeks ekor dan diagnostik EVT | JSON utama, `analysis.evt` dan `analysis.evt_precision` |
+| Tabel 4.11 | Ringkasan uji dan putusan hipotesis | JSON utama, `analysis.h1`; `06_h2_test/h2_test.json` |
+| Tidak dibahas di buku | Prediktor *baseline* per *fold* dan selisihnya terhadap SVD/NMF | `outputs/bab4_recall/03_baseline_rerun/`, `04_kombinasi/tables/*_vs_baseline*.csv`, `07_gambar_revisi/` (gambar versi lama dengan garis *baseline*) |
 | Lampiran B | Deviasi protokol | JSON utama, `analysis.deviations` (31 butir) dan bagian **Deviasi** di bawah |
 
 ### Isi JSON utama
@@ -176,6 +183,7 @@ Sumber tiap keluaran `outputs/bab4_recall/`:
 - W1–W5 (`01_pergroup` sampai `05_verifikasi_bab4`, `manifest.json`, `logs/run.log`) dihitung dari JSON 4 Nov. Hash `d3430688…` tercatat di `manifest.json`, `pergroup.json`, `dp_test.json`, dan `verifikasi_bab4.json`.
 - W6 (`06_h2_test`) dihitung dari JSON 10 Des. Hash `334c5e94…` tercatat di `h2_test.json`.
 - W7 dan W8 (`07_gambar_revisi`, `08_gambar_id`) dibuat sesudah analisis ulang 10 Des dan tidak mencatat hash.
+- `09_gambar_tanpa_baseline` (W7 dengan `--tanpa-baseline`, 14 Des) dihitung dari JSON 4 Nov. Hasilnya identik piksel demi piksel dengan hasil dari JSON 10 Des.
 
 Di repositori ini, skrip `recall/` membaca `outputs/hasil_running_opsiC_v3.json`, yaitu JSON 4 Nov.
 
