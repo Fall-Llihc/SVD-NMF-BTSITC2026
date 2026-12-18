@@ -1,0 +1,160 @@
+{
+ "runs": [
+  {
+   "utc": "2026-12-16T00:58:21.001168+00:00",
+   "jobs": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "status": {
+    "R1": {
+     "ok": true,
+     "seconds": 8.361197471618652,
+     "summary": "anchor cocok paper: True; kesimpulan RQ1 tidak bergantung pada perbedaan k (tidak ada gap tingkat A pada k yang sama)"
+    },
+    "R2": {
+     "ok": true,
+     "seconds": 3.354604721069336,
+     "summary": "fold 0 bersih: True; fold 0 di luar PI95 fold 1-4: ['SVD-NMF|gap_age_ref']"
+    },
+    "R3": {
+     "ok": true,
+     "seconds": 0.03701496124267578,
+     "summary": "SVD: terbaik-kedua 0.00033; NMF: terbaik-kedua 0.00094"
+    },
+    "R4": {
+     "ok": true,
+     "seconds": 2.8732776641845703,
+     "summary": "dipertahankan: A(alpha) full > member5 pada jumlah pseudo-rating yang dicocokkan"
+    },
+    "R5": {
+     "ok": true,
+     "seconds": 10.937831401824951,
+     "summary": "85 butir, tidak cocok 3, tidak tersedia 0"
+    }
+   },
+   "issues": [
+    {
+     "work": "R-5",
+     "message": "Tabel II II-03 estimasi (SVD vs bias-only, gap usia): tercetak -0.0303, recall -0.030365270073941297"
+    },
+    {
+     "work": "R-5",
+     "message": "Tabel II II-04 estimasi (NMF vs bias-only, gap usia): tercetak -0.0255, recall -0.025553240897635665"
+    },
+    {
+     "work": "R-5",
+     "message": "IV.A cold MAE SVD-NMF CI atas: tercetak -0.0136, recall -0.01365803180906668"
+    }
+   ],
+   "protected_unchanged": true,
+   "n_protected_files": 835,
+   "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_surprise": "1.1.5",
+    "quick": false
+   },
+   "seconds_total": 26.095283031463623
+  },
+  {
+   "utc": "2026-12-16T01:20:52.104439+00:00",
+   "jobs": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "status": {
+    "T1": {
+     "ok": true,
+     "seconds": 870.2032849788666,
+     "summary": "hp terbaik SVDnb {'hp': {'reg_all': 0.05, 'lr_all': 0.0025, 'n_epochs': 160}, 'val_MAE': 0.6735173059294015}"
+    },
+    "T2": {
+     "ok": true,
+     "seconds": 469.9223198890686,
+     "summary": "dihitung 10, dari cache 0"
+    },
+    "T3": {
+     "ok": true,
+     "seconds": 2.6641957759857178,
+     "summary": "gap tingkat A: tidak ada"
+    }
+   },
+   "issues": [],
+   "protected_unchanged": true,
+   "n_protected_files": 835,
+   "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_surprise": "1.1.5",
+    "quick": false
+   },
+   "seconds_total": 1343.529138803482
+  },
+  {
+   "utc": "2026-12-16T08:53:36.193930+00:00",
+   "jobs": [
+    "T4"
+   ],
+   "status": {
+    "T4": {
+     "ok": true,
+     "seconds": 15266.749281406403,
+     "summary": "{\"SVD\": \"hasil jalur pengguna lama pada k terpilih identik dengan nested tuning\", \"NMF\": \"hasil jalur pengguna lama pada k terpilih identik dengan nested tuning\"}"
+    }
+   },
+   "issues": [],
+   "protected_unchanged": true,
+   "n_protected_files": 835,
+   "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit_surprise": "1.1.5",
+    "quick": false
+   },
+   "seconds_total": 15267.618165969849
+  }
+ ],
+ "outputs_sha256": {
+  "outputs\\revisi_camready\\R1\\R1_matched_k.json": "2bf8bba5737439ea6f75cab73cb6a9bef7e595a168f0cd96b27063086117a2f5",
+  "outputs\\revisi_camready\\R1\\R1_pooled_points.csv": "7c05f2aaf35141c1fee2b4e901532ad394286240a76cd969201effa8b70040a9",
+  "outputs\\revisi_camready\\R1\\R1_tests.csv": "d59f6ffcbdf75be1886975ef5cc589e8a1296093c742eac9abab0fe4940b4984",
+  "outputs\\revisi_camready\\R2\\R2_differences.csv": "a4a326c15af73bff56d4141a7beda207b985324961d2e9be208fdef52ab2b960",
+  "outputs\\revisi_camready\\R2\\R2_fold0.json": "c799b85c225d87617aa48972cec4ae96eb0874461028d2d220a541cce6cc291d",
+  "outputs\\revisi_camready\\R2\\R2_per_fold_levels.csv": "c10f12f0afa07f60577fdf714315bec5a73f163367f1069166847d77e333064d",
+  "outputs\\revisi_camready\\R3\\R3_tuning.json": "fd37824cf59e9fc18b8b88e18b95f53db323edc823b6e30365affb8c144b9113",
+  "outputs\\revisi_camready\\R3\\R3_tuning_summary.csv": "817d2bbe8f46196be117d87b4801f363a4f538010001a0f3c01e70d646d52308",
+  "outputs\\revisi_camready\\R4\\R4_descriptive.csv": "7eff8a57d0c4236fcd7c9467a0506bbf67cf33a899b4c89b3995bf5fb7d35e3c",
+  "outputs\\revisi_camready\\R4\\R4_tests.csv": "58752f6d5b2e41a9460f9a43d0d9e364f35c3666ec7998dd0e4947134703d8ff",
+  "outputs\\revisi_camready\\R4\\R4_weight_matched.json": "0b95f14ac934119216d89edb5c362251989be0d05c456531f9768fc7c9abc6ba",
+  "outputs\\revisi_camready\\R5\\R5_checks.csv": "b4846bcdc9d252077b3041bb7c1221e9ecc99854700f787e9c55b5bc9fc92d3b",
+  "outputs\\revisi_camready\\R5\\R5_raw_values.json": "42cf7d923fd1fd227d7465d54cf111d9149e585134b353631bd04053117ba157",
+  "outputs\\revisi_camready\\T1\\T1_tuning_svdnb.json": "49d1bc397dcf0a007e8c4aeba97f68cfad8a611bbf5b9b98dbd60cc7347b181e",
+  "outputs\\revisi_camready\\T2\\T2_cells_svdnb.json": "2a3dfd8870b0ef2b9893f3f77ac65c2c01eb924010ac8594a6057bceea16cf13",
+  "outputs\\revisi_camready\\T3\\T3_svdnb_inference.json": "1acf6df13d0e8a8e47e4c7c3821cc65435c5ad1bb8cc046959fb5df4d24a1a70",
+  "outputs\\revisi_camready\\T3\\T3_table_I_rows.csv": "11b04806a5f52ad581601248d067a99338d4844c45e55d6dd87d1940902e5ff1",
+  "outputs\\revisi_camready\\T3\\T3_tests.csv": "d18a49a7decbb30565acfc11f1d635772571b69856bf76195cd1a73696c07a46",
+  "outputs\\revisi_camready\\T4\\T4_NMF_k200_fold1.json": "29d04c18a820422105daf2bf27dea22b73d5e4d09bc2007485d84a6ff70c1635",
+  "outputs\\revisi_camready\\T4\\T4_NMF_k200_fold2.json": "f7891952ef4547b4b90547e189fb8a1b388ddf269444c16611faf6b7173f89cc",
+  "outputs\\revisi_camready\\T4\\T4_NMF_k200_fold3.json": "b9ba4afb30da5e8e932454e220035e6a5d26453c515b2c94b6ba09ce87a8424e",
+  "outputs\\revisi_camready\\T4\\T4_NMF_k200_fold4.json": "5122a17263b171e1933eff9ab9e10e62637904e54e9fc40d7bedd97214d5c84a",
+  "outputs\\revisi_camready\\T4\\T4_summary.json": "a03e21d86f64f649b809fb42e0d63a2ae388071a6405fe5c707a58d12d2e5b67",
+  "outputs\\revisi_camready\\T4\\T4_SVD_k20_fold1.json": "acc4836311231adcc97d9b49f45c6ad23051756d1724bc84f9128607002cb191",
+  "outputs\\revisi_camready\\T4\\T4_SVD_k20_fold2.json": "d23d049d5d85f4998cefc821ff63181f4b480aa1b74c408f62f1b3436c75ff55",
+  "outputs\\revisi_camready\\T4\\T4_SVD_k20_fold3.json": "ccc92b51fdf35afb958fbd7bc4bd341792db7636932116dd6e5438bc0e0b94c1",
+  "outputs\\revisi_camready\\T4\\T4_SVD_k20_fold4.json": "4f49de8a2c79c2c30365adab770300f7049997bc1c50f7cf21a695cab63d0e3a"
+ }
+}

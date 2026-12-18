@@ -1,0 +1,156 @@
+{
+ "model": "NMF",
+ "k": 200,
+ "fold": 4,
+ "rows": [
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.02,
+   "reg_qi": 0.02,
+   "n_epochs": 200,
+   "biased": false,
+   "val_MAE": 0.6928911472379775,
+   "train_mae_sample": 0.37185063988291994,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 198.44101539999974
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.02,
+   "reg_qi": 0.02,
+   "n_epochs": 300,
+   "biased": false,
+   "val_MAE": 0.6990987382369064,
+   "train_mae_sample": 0.33145644977268385,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 303.31353639999725
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.02,
+   "reg_qi": 0.02,
+   "n_epochs": 400,
+   "biased": false,
+   "val_MAE": 0.7022477861926028,
+   "train_mae_sample": 0.31502095652980366,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 397.69991039999877
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.06,
+   "reg_qi": 0.06,
+   "n_epochs": 200,
+   "biased": false,
+   "val_MAE": 0.6806171279947404,
+   "train_mae_sample": 0.5374001052477498,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 227.5070246000032
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.06,
+   "reg_qi": 0.06,
+   "n_epochs": 300,
+   "biased": false,
+   "val_MAE": 0.6778893295587273,
+   "train_mae_sample": 0.5124380769158908,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 313.9004101000028
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.06,
+   "reg_qi": 0.06,
+   "n_epochs": 400,
+   "biased": false,
+   "val_MAE": 0.6772377740575624,
+   "train_mae_sample": 0.5000445060814309,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 393.1590622999938
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.15,
+   "reg_qi": 0.15,
+   "n_epochs": 200,
+   "biased": false,
+   "val_MAE": 0.7182165298303953,
+   "train_mae_sample": 0.6966532311970856,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 200.36218250000093
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.15,
+   "reg_qi": 0.15,
+   "n_epochs": 300,
+   "biased": false,
+   "val_MAE": 0.7155152440315614,
+   "train_mae_sample": 0.6929141191280513,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 310.216379599995
+  },
+  {
+   "model": "NMF",
+   "k": 200,
+   "fold": 4,
+   "reg_pu": 0.15,
+   "reg_qi": 0.15,
+   "n_epochs": 400,
+   "biased": false,
+   "val_MAE": 0.7144337815239172,
+   "train_mae_sample": 0.691187049753659,
+   "train_mae_global_mean": 0.9350550938986638,
+   "diverged": false,
+   "seconds": 454.99360270000034
+  }
+ ],
+ "best": {
+  "hp": {
+   "reg_pu": 0.06,
+   "reg_qi": 0.06,
+   "n_epochs": 400
+  },
+  "val_MAE": 0.6772377740575624
+ },
+ "second": {
+  "hp": {
+   "reg_pu": 0.06,
+   "reg_qi": 0.06,
+   "n_epochs": 300
+  },
+  "val_MAE": 0.6778893295587273
+ },
+ "best_minus_second": 0.0006515555011649132,
+ "grid_edges": [
+  "n_epochs=400 (maksimum grid)"
+ ],
+ "n_fit": 722268,
+ "n_val": 80285,
+ "n_diverged": 0
+}

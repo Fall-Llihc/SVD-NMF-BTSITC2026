@@ -1,0 +1,1719 @@
+{
+ "checks": [
+  {
+   "item": "Tabel I warm SVD mae",
+   "printed": 0.67,
+   "decimals": 4,
+   "recall": 0.6700006779798106,
+   "recall_rounded": 0.67,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm SVD gap_gender",
+   "printed": 0.0349,
+   "decimals": 4,
+   "recall": 0.0349407066784726,
+   "recall_rounded": 0.0349,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm SVD gap_age_ref",
+   "printed": 0.065,
+   "decimals": 4,
+   "recall": 0.06502491937124277,
+   "recall_rounded": 0.065,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm SVD gap_occ",
+   "printed": 0.0332,
+   "decimals": 4,
+   "recall": 0.03315437086102724,
+   "recall_rounded": 0.0332,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm NMF mae",
+   "printed": 0.6706,
+   "decimals": 4,
+   "recall": 0.670586446247989,
+   "recall_rounded": 0.6706,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm NMF gap_gender",
+   "printed": 0.0351,
+   "decimals": 4,
+   "recall": 0.03514958687168257,
+   "recall_rounded": 0.0351,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm NMF gap_age_ref",
+   "printed": 0.0698,
+   "decimals": 4,
+   "recall": 0.0698369485475484,
+   "recall_rounded": 0.0698,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm NMF gap_occ",
+   "printed": 0.0343,
+   "decimals": 4,
+   "recall": 0.03428715483396916,
+   "recall_rounded": 0.0343,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm baseline mae",
+   "printed": 0.7193,
+   "decimals": 4,
+   "recall": 0.7193250541239551,
+   "recall_rounded": 0.7193,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm baseline gap_gender",
+   "printed": 0.0283,
+   "decimals": 4,
+   "recall": 0.028324732179151546,
+   "recall_rounded": 0.0283,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm baseline gap_age_ref",
+   "printed": 0.0954,
+   "decimals": 4,
+   "recall": 0.09539018944518407,
+   "recall_rounded": 0.0954,
+   "match": true
+  },
+  {
+   "item": "Tabel I warm baseline gap_occ",
+   "printed": 0.0487,
+   "decimals": 4,
+   "recall": 0.0487169109838127,
+   "recall_rounded": 0.0487,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold SVD mae",
+   "printed": 0.7908,
+   "decimals": 4,
+   "recall": 0.7908418202030522,
+   "recall_rounded": 0.7908,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold SVD gap_gender",
+   "printed": 0.0204,
+   "decimals": 4,
+   "recall": 0.020448684515675608,
+   "recall_rounded": 0.0204,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold NMF mae",
+   "printed": 0.8102,
+   "decimals": 4,
+   "recall": 0.8101852516046802,
+   "recall_rounded": 0.8102,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold NMF gap_gender",
+   "printed": 0.0263,
+   "decimals": 4,
+   "recall": 0.02626775003510695,
+   "recall_rounded": 0.0263,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold baseline mae",
+   "printed": 0.7804,
+   "decimals": 4,
+   "recall": 0.7804434166232775,
+   "recall_rounded": 0.7804,
+   "match": true
+  },
+  {
+   "item": "Tabel I cold baseline gap_gender",
+   "printed": 0.0187,
+   "decimals": 4,
+   "recall": 0.018669800414242377,
+   "recall_rounded": 0.0187,
+   "match": true
+  },
+  {
+   "item": "Tabel I catatan SVD rmse (rata-rata fold)",
+   "printed": 0.854,
+   "decimals": 3,
+   "recall": 0.8541396055956625,
+   "recall_rounded": 0.854,
+   "match": true
+  },
+  {
+   "item": "Tabel I catatan NMF rmse (rata-rata fold)",
+   "printed": 0.847,
+   "decimals": 3,
+   "recall": 0.8472263052919647,
+   "recall_rounded": 0.847,
+   "match": true
+  },
+  {
+   "item": "Tabel I catatan SVD p10 (rata-rata fold)",
+   "printed": 0.071,
+   "decimals": 3,
+   "recall": 0.07134775882326685,
+   "recall_rounded": 0.071,
+   "match": true
+  },
+  {
+   "item": "Tabel I catatan NMF p10 (rata-rata fold)",
+   "printed": 0.104,
+   "decimals": 3,
+   "recall": 0.10422971234461831,
+   "recall_rounded": 0.104,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-01 estimasi (SVD vs bias-only, gap gender)",
+   "printed": 0.0066,
+   "decimals": 4,
+   "recall": 0.006615974499321053,
+   "recall_rounded": 0.0066,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-01 CI bawah",
+   "printed": 0.0033,
+   "decimals": 4,
+   "recall": 0.0033274010722775626,
+   "recall_rounded": 0.0033,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-01 CI atas",
+   "printed": 0.0099,
+   "decimals": 4,
+   "recall": 0.009902891794790184,
+   "recall_rounded": 0.0099,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-02 estimasi (NMF vs bias-only, gap gender)",
+   "printed": 0.0068,
+   "decimals": 4,
+   "recall": 0.006824854692531024,
+   "recall_rounded": 0.0068,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-02 CI bawah",
+   "printed": 0.0041,
+   "decimals": 4,
+   "recall": 0.004102354363741628,
+   "recall_rounded": 0.0041,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-02 CI atas",
+   "printed": 0.0096,
+   "decimals": 4,
+   "recall": 0.009566505974591591,
+   "recall_rounded": 0.0096,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-03 estimasi (SVD vs bias-only, gap usia)",
+   "printed": -0.0303,
+   "decimals": 4,
+   "recall": -0.030365270073941297,
+   "recall_rounded": -0.0304,
+   "match": false
+  },
+  {
+   "item": "Tabel II II-03 CI bawah",
+   "printed": -0.0343,
+   "decimals": 4,
+   "recall": -0.03426188968980301,
+   "recall_rounded": -0.0343,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-03 CI atas",
+   "printed": -0.0266,
+   "decimals": 4,
+   "recall": -0.026631541984885668,
+   "recall_rounded": -0.0266,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-04 estimasi (NMF vs bias-only, gap usia)",
+   "printed": -0.0255,
+   "decimals": 4,
+   "recall": -0.025553240897635665,
+   "recall_rounded": -0.0256,
+   "match": false
+  },
+  {
+   "item": "Tabel II II-04 CI bawah",
+   "printed": -0.032,
+   "decimals": 4,
+   "recall": -0.03196553239096776,
+   "recall_rounded": -0.032,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-04 CI atas",
+   "printed": -0.0194,
+   "decimals": 4,
+   "recall": -0.019357460461693878,
+   "recall_rounded": -0.0194,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-05 estimasi (SVD full a8 vs a0, A(alpha))",
+   "printed": 0.065,
+   "decimals": 3,
+   "recall": 0.06544598070573843,
+   "recall_rounded": 0.065,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-05 CI bawah",
+   "printed": 0.055,
+   "decimals": 3,
+   "recall": 0.05534247961830436,
+   "recall_rounded": 0.055,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-05 CI atas",
+   "printed": 0.076,
+   "decimals": 3,
+   "recall": 0.07554948179317249,
+   "recall_rounded": 0.076,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-06 estimasi (NMF full a8 vs a0, A(alpha))",
+   "printed": 0.107,
+   "decimals": 3,
+   "recall": 0.10675728357359286,
+   "recall_rounded": 0.107,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-06 CI bawah",
+   "printed": 0.095,
+   "decimals": 3,
+   "recall": 0.09542279912465407,
+   "recall_rounded": 0.095,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-06 CI atas",
+   "printed": 0.118,
+   "decimals": 3,
+   "recall": 0.11809176802253166,
+   "recall_rounded": 0.118,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-07 estimasi (NMF full a8 vs a0, gap gender)",
+   "printed": 0.0066,
+   "decimals": 4,
+   "recall": 0.006598218218747176,
+   "recall_rounded": 0.0066,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-07 CI bawah",
+   "printed": 0.0048,
+   "decimals": 4,
+   "recall": 0.004846364266065851,
+   "recall_rounded": 0.0048,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-07 CI atas",
+   "printed": 0.0084,
+   "decimals": 4,
+   "recall": 0.008361278923000107,
+   "recall_rounded": 0.0084,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-08 estimasi (member5 vs full a8, SVD warm MAE)",
+   "printed": -0.0089,
+   "decimals": 4,
+   "recall": -0.008946221479490979,
+   "recall_rounded": -0.0089,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-08 CI bawah",
+   "printed": -0.0101,
+   "decimals": 4,
+   "recall": -0.010071411259601112,
+   "recall_rounded": -0.0101,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-08 CI atas",
+   "printed": -0.0078,
+   "decimals": 4,
+   "recall": -0.007826493142464768,
+   "recall_rounded": -0.0078,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-09 estimasi (member5 vs full a8, NMF warm gap gender)",
+   "printed": -0.0075,
+   "decimals": 4,
+   "recall": -0.007459717788453779,
+   "recall_rounded": -0.0075,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-09 CI bawah",
+   "printed": -0.0087,
+   "decimals": 4,
+   "recall": -0.00871966316488264,
+   "recall_rounded": -0.0087,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-09 CI atas",
+   "printed": -0.0062,
+   "decimals": 4,
+   "recall": -0.006205854036211659,
+   "recall_rounded": -0.0062,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-10 estimasi (member5 vs full a8, SVD cold MAE)",
+   "printed": -0.0193,
+   "decimals": 4,
+   "recall": -0.01932217462574648,
+   "recall_rounded": -0.0193,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-10 CI bawah",
+   "printed": -0.0264,
+   "decimals": 4,
+   "recall": -0.02644794872921509,
+   "recall_rounded": -0.0264,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-10 CI atas",
+   "printed": -0.0123,
+   "decimals": 4,
+   "recall": -0.012307787358080774,
+   "recall_rounded": -0.0123,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-11 estimasi (member5 vs full a8, NMF cold MAE)",
+   "printed": -0.0149,
+   "decimals": 4,
+   "recall": -0.014933949317364248,
+   "recall_rounded": -0.0149,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-11 CI bawah",
+   "printed": -0.0188,
+   "decimals": 4,
+   "recall": -0.018784437628040742,
+   "recall_rounded": -0.0188,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-11 CI atas",
+   "printed": -0.0112,
+   "decimals": 4,
+   "recall": -0.011170332458056768,
+   "recall_rounded": -0.0112,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-12 estimasi (NMF profil penuh vs Default a8, MAE)",
+   "printed": -0.0129,
+   "decimals": 4,
+   "recall": -0.012938938134538058,
+   "recall_rounded": -0.0129,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-12 CI bawah",
+   "printed": -0.0147,
+   "decimals": 4,
+   "recall": -0.014667937437639606,
+   "recall_rounded": -0.0147,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-12 CI atas",
+   "printed": -0.0113,
+   "decimals": 4,
+   "recall": -0.011285423729947642,
+   "recall_rounded": -0.0113,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-13 estimasi (NMF profil penuh vs Default a1, gap gender)",
+   "printed": 0.0378,
+   "decimals": 4,
+   "recall": 0.03776963101010222,
+   "recall_rounded": 0.0378,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-13 CI bawah",
+   "printed": 0.0272,
+   "decimals": 4,
+   "recall": 0.027242521087019293,
+   "recall_rounded": 0.0272,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-13 CI atas",
+   "printed": 0.0436,
+   "decimals": 4,
+   "recall": 0.04362400537138112,
+   "recall_rounded": 0.0436,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-14 estimasi (NMF profil penuh vs Default a8, gap gender)",
+   "printed": 0.0267,
+   "decimals": 4,
+   "recall": 0.0266911052483213,
+   "recall_rounded": 0.0267,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-14 CI bawah",
+   "printed": 0.015,
+   "decimals": 4,
+   "recall": 0.014990442427455437,
+   "recall_rounded": 0.015,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-14 CI atas",
+   "printed": 0.0337,
+   "decimals": 4,
+   "recall": 0.03365496199492928,
+   "recall_rounded": 0.0337,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-15 estimasi (dengan vs tanpa pekerjaan a8, SVD MAE)",
+   "printed": 0.006,
+   "decimals": 4,
+   "recall": 0.005972534062966495,
+   "recall_rounded": 0.006,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-15 CI bawah",
+   "printed": 0.0047,
+   "decimals": 4,
+   "recall": 0.004684424957856424,
+   "recall_rounded": 0.0047,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-15 CI atas",
+   "printed": 0.0073,
+   "decimals": 4,
+   "recall": 0.007260434286273402,
+   "recall_rounded": 0.0073,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-16 estimasi (dengan vs tanpa pekerjaan a8, NMF MAE)",
+   "printed": 0.0067,
+   "decimals": 4,
+   "recall": 0.006682596771823035,
+   "recall_rounded": 0.0067,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-16 CI bawah",
+   "printed": 0.0062,
+   "decimals": 4,
+   "recall": 0.006220420804837025,
+   "recall_rounded": 0.0062,
+   "match": true
+  },
+  {
+   "item": "Tabel II II-16 CI atas",
+   "printed": 0.0071,
+   "decimals": 4,
+   "recall": 0.007144229213498092,
+   "recall_rounded": 0.0071,
+   "match": true
+  },
+  {
+   "item": "IV.A cold MAE SVD-NMF (rata-rata fold)",
+   "printed": -0.0194,
+   "decimals": 4,
+   "recall": -0.019393732514616513,
+   "recall_rounded": -0.0194,
+   "match": true
+  },
+  {
+   "item": "IV.A cold MAE SVD-NMF CI bawah",
+   "printed": -0.0251,
+   "decimals": 4,
+   "recall": -0.025129433220166347,
+   "recall_rounded": -0.0251,
+   "match": true
+  },
+  {
+   "item": "IV.A cold MAE SVD-NMF CI atas",
+   "printed": -0.0136,
+   "decimals": 4,
+   "recall": -0.01365803180906668,
+   "recall_rounded": -0.0137,
+   "match": false
+  },
+  {
+   "item": "IV.D SVD member5 penurunan MAE min",
+   "printed": 0.018,
+   "decimals": 3,
+   "recall": 0.017763785332293947,
+   "recall_rounded": 0.018,
+   "match": true
+  },
+  {
+   "item": "IV.D SVD member5 penurunan MAE maks",
+   "printed": 0.028,
+   "decimals": 3,
+   "recall": 0.028183177610815013,
+   "recall_rounded": 0.028,
+   "match": true
+  },
+  {
+   "item": "IV.D NMF member5 penurunan MAE min",
+   "printed": 0.015,
+   "decimals": 3,
+   "recall": 0.014933949317364248,
+   "recall_rounded": 0.015,
+   "match": true
+  },
+  {
+   "item": "IV.D NMF member5 penurunan MAE maks",
+   "printed": 0.021,
+   "decimals": 3,
+   "recall": 0.02092903245224309,
+   "recall_rounded": 0.021,
+   "match": true
+  },
+  {
+   "item": "IV.C A(alpha) SVD|full|a1",
+   "printed": 0.046,
+   "decimals": 3,
+   "recall": 0.046421688888202556,
+   "recall_rounded": 0.046,
+   "match": true
+  },
+  {
+   "item": "IV.C A(alpha) NMF|full|a1",
+   "printed": 0.078,
+   "decimals": 3,
+   "recall": 0.0778590295363979,
+   "recall_rounded": 0.078,
+   "match": true
+  },
+  {
+   "item": "IV.C A(alpha) SVD|member5|a8",
+   "printed": -0.005,
+   "decimals": 3,
+   "recall": -0.005250522667956769,
+   "recall_rounded": -0.005,
+   "match": true
+  },
+  {
+   "item": "IV.C A(alpha) NMF|member5|a8",
+   "printed": 0.0005,
+   "decimals": 4,
+   "recall": 0.00048451966666930856,
+   "recall_rounded": 0.0005,
+   "match": true
+  },
+  {
+   "item": "IV.C median w_u full a1",
+   "printed": 0.15,
+   "decimals": 2,
+   "recall": 0.1541880341880342,
+   "recall_rounded": 0.15,
+   "match": true
+  },
+  {
+   "item": "IV.C median w_u member5 a8",
+   "printed": 0.24,
+   "decimals": 2,
+   "recall": 0.2380990099009901,
+   "recall_rounded": 0.24,
+   "match": true
+  },
+  {
+   "item": "IV.C cos SVD full a1",
+   "printed": -0.95,
+   "decimals": 2,
+   "recall": -0.9517193627574354,
+   "recall_rounded": -0.95,
+   "match": true
+  },
+  {
+   "item": "IV.C cos SVD member5 a8",
+   "printed": 0.97,
+   "decimals": 2,
+   "recall": 0.9652969154800755,
+   "recall_rounded": 0.97,
+   "match": true
+  }
+ ],
+ "n_checks": 85,
+ "n_mismatch": 3,
+ "n_not_available": 0,
+ "rounding_table_I_vs_II": {
+  "SVD|gap_age_ref": {
+   "table_I_column_difference": -0.0304,
+   "table_II_printed": -0.0303,
+   "pooled_unrounded": -0.030365270073941297,
+   "consistent": false
+  },
+  "NMF|gap_age_ref": {
+   "table_I_column_difference": -0.0256,
+   "table_II_printed": -0.0255,
+   "pooled_unrounded": -0.025553240897635665,
+   "consistent": false
+  },
+  "SVD|gap_gender": {
+   "table_I_column_difference": 0.0066,
+   "table_II_printed": 0.0066,
+   "pooled_unrounded": 0.006615974499321053,
+   "consistent": true
+  },
+  "NMF|gap_gender": {
+   "table_I_column_difference": 0.0068,
+   "table_II_printed": 0.0068,
+   "pooled_unrounded": 0.006824854692531024,
+   "consistent": true
+  }
+ },
+ "table_II_recomputed": {
+  "II-01": {
+   "desc": "SVD vs bias-only, gap gender",
+   "mode": "pooled",
+   "estimate": 0.006615974499321053,
+   "nb_mean": 0.006615146433533873,
+   "nb_ci95": [
+    0.0033274010722775626,
+    0.009902891794790184
+   ],
+   "pooled": {
+    "a": 0.0349407066784726,
+    "b": 0.028324732179151546,
+    "est": 0.006615974499321053,
+    "ci95": [
+     0.0026020253339480498,
+     0.010717255274150371
+    ],
+    "p": 0.0014
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.005713008205159636,
+     "a": 0.03210663641479383,
+     "b": 0.026368218941418498
+    },
+    "1": {
+     "diff": 0.008266413530375999,
+     "a": 0.03820091609140419,
+     "b": 0.029915561705774807
+    },
+    "2": {
+     "diff": 0.0054979226190793535,
+     "a": 0.032188697751309725,
+     "b": 0.02668581058598085
+    },
+    "3": {
+     "diff": 0.008749548104683971,
+     "a": 0.03705071358551515,
+     "b": 0.02835107456031405
+    },
+    "4": {
+     "diff": 0.004848839708370412,
+     "a": 0.03518666288874339,
+     "b": 0.030344447088898163
+    }
+   }
+  },
+  "II-02": {
+   "desc": "NMF vs bias-only, gap gender",
+   "mode": "pooled",
+   "estimate": 0.006824854692531024,
+   "nb_mean": 0.006834430169166609,
+   "nb_ci95": [
+    0.004102354363741628,
+    0.009566505974591591
+   ],
+   "pooled": {
+    "a": 0.03514958687168257,
+    "b": 0.028324732179151546,
+    "est": 0.006824854692531024,
+    "ci95": [
+     0.0028942670848872754,
+     0.010745303197360473
+    ],
+    "p": 0.0008
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.005602398942183606,
+     "a": 0.03199783058786798,
+     "b": 0.026368218941418498
+    },
+    "1": {
+     "diff": 0.007296740294781828,
+     "a": 0.037222724173315846,
+     "b": 0.029915561705774807
+    },
+    "2": {
+     "diff": 0.005326038584777593,
+     "a": 0.03201720882558046,
+     "b": 0.02668581058598085
+    },
+    "3": {
+     "diff": 0.008974806551300589,
+     "a": 0.03726808744987076,
+     "b": 0.02835107456031405
+    },
+    "4": {
+     "diff": 0.006972166472789434,
+     "a": 0.037310617730634266,
+     "b": 0.030344447088898163
+    }
+   }
+  },
+  "II-03": {
+   "desc": "SVD vs bias-only, gap usia",
+   "mode": "pooled",
+   "estimate": -0.030365270073941297,
+   "nb_mean": -0.03044671583734434,
+   "nb_ci95": [
+    -0.03426188968980301,
+    -0.026631541984885668
+   ],
+   "pooled": {
+    "a": 0.06502491937124277,
+    "b": 0.09539018944518407,
+    "est": -0.030365270073941297,
+    "ci95": [
+     -0.050790283188820465,
+     -0.012608228527110165
+    ],
+    "p": 0.0004
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.028996758432340737,
+     "a": 0.08204429935111446,
+     "b": 0.11101040518513117
+    },
+    "1": {
+     "diff": -0.029619596374168708,
+     "a": 0.058438807841509344,
+     "b": 0.08807950255752339
+    },
+    "2": {
+     "diff": -0.032519040231273756,
+     "a": 0.05757479310817959,
+     "b": 0.09000635890551467
+    },
+    "3": {
+     "diff": -0.028348853112873596,
+     "a": 0.05976834948920573,
+     "b": 0.0882061602582006
+    },
+    "4": {
+     "diff": -0.03274933103606491,
+     "a": 0.06705716065034373,
+     "b": 0.09945713550887036
+    }
+   }
+  },
+  "II-04": {
+   "desc": "NMF vs bias-only, gap usia",
+   "mode": "pooled",
+   "estimate": -0.025553240897635665,
+   "nb_mean": -0.02566149642633082,
+   "nb_ci95": [
+    -0.03196553239096776,
+    -0.019357460461693878
+   ],
+   "pooled": {
+    "a": 0.0698369485475484,
+    "b": 0.09539018944518407,
+    "est": -0.025553240897635665,
+    "ci95": [
+     -0.04362454504072136,
+     -0.009503016640740224
+    ],
+    "p": 0.0004
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.030097342870927583,
+     "a": 0.08102995707755167,
+     "b": 0.11101040518513117
+    },
+    "1": {
+     "diff": -0.021830435893689767,
+     "a": 0.06633081950768993,
+     "b": 0.08807950255752339
+    },
+    "2": {
+     "diff": -0.025915556745060665,
+     "a": 0.06419544348651562,
+     "b": 0.09000635890551467
+    },
+    "3": {
+     "diff": -0.022882783192709418,
+     "a": 0.06525536558593359,
+     "b": 0.0882061602582006
+    },
+    "4": {
+     "diff": -0.027581363429266675,
+     "a": 0.07221200397692074,
+     "b": 0.09945713550887036
+    }
+   }
+  },
+  "II-05": {
+   "desc": "SVD full a8 vs a0, A(alpha)",
+   "mode": "fold",
+   "estimate": 0.06544598070573843,
+   "nb_mean": 0.06544598070573843,
+   "nb_ci95": [
+    0.05534247961830436,
+    0.07554948179317249
+   ],
+   "pooled": null,
+   "per_fold": {
+    "0": {
+     "diff": 0.06277693309592988,
+     "a": 0.05889649453559033,
+     "b": -0.003917046541086287
+    },
+    "1": {
+     "diff": 0.0657710975024812,
+     "a": 0.06285479924469362,
+     "b": -0.0029160383275283874
+    },
+    "2": {
+     "diff": 0.05860339219008315,
+     "a": 0.0552841695624412,
+     "b": -0.00334780647049277
+    },
+    "3": {
+     "diff": 0.06676331898047587,
+     "a": 0.06380140866694503,
+     "b": -0.002985813645332038
+    },
+    "4": {
+     "diff": 0.07331516175972203,
+     "a": 0.06748537159689069,
+     "b": -0.005836622904730627
+    }
+   }
+  },
+  "II-06": {
+   "desc": "NMF full a8 vs a0, A(alpha)",
+   "mode": "fold",
+   "estimate": 0.10675728357359286,
+   "nb_mean": 0.10675728357359286,
+   "nb_ci95": [
+    0.09542279912465407,
+    0.11809176802253166
+   ],
+   "pooled": null,
+   "per_fold": {
+    "0": {
+     "diff": 0.10165467048609965,
+     "a": 0.10362944528758826,
+     "b": 0.0019304241738127663
+    },
+    "1": {
+     "diff": 0.1139339823280754,
+     "a": 0.11443788908608285,
+     "b": 0.0005140217885450694
+    },
+    "2": {
+     "diff": 0.09965001908193856,
+     "a": 0.10186752577955957,
+     "b": 0.0021822289695808753
+    },
+    "3": {
+     "diff": 0.11119985987807864,
+     "a": 0.11239294685159415,
+     "b": 0.0011803566203877694
+    },
+    "4": {
+     "diff": 0.10734788609377206,
+     "a": 0.1085892626612506,
+     "b": 0.0012347278147138568
+    }
+   }
+  },
+  "II-07": {
+   "desc": "NMF full a8 vs a0, gap gender",
+   "mode": "pooled",
+   "estimate": 0.006598218218747176,
+   "nb_mean": 0.006603821594532979,
+   "nb_ci95": [
+    0.004846364266065851,
+    0.008361278923000107
+   ],
+   "pooled": {
+    "a": 0.041747805090429746,
+    "b": 0.03514958687168257,
+    "est": 0.006598218218747176,
+    "ci95": [
+     0.005192370162587369,
+     0.008029844997741729
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.007533607857193973,
+     "a": 0.03951653939634869,
+     "b": 0.03199783058786798
+    },
+    "1": {
+     "diff": 0.006826804543245803,
+     "a": 0.0440528666549278,
+     "b": 0.037222724173315846
+    },
+    "2": {
+     "diff": 0.006765111993038185,
+     "a": 0.03876930932852596,
+     "b": 0.03201720882558046
+    },
+    "3": {
+     "diff": 0.0068843241288091125,
+     "a": 0.044146467560970626,
+     "b": 0.03726808744987076
+    },
+    "4": {
+     "diff": 0.005009259450377816,
+     "a": 0.04228997084542019,
+     "b": 0.037310617730634266
+    }
+   }
+  },
+  "II-08": {
+   "desc": "member5 vs full a8, SVD warm MAE",
+   "mode": "pooled",
+   "estimate": -0.008946221479490979,
+   "nb_mean": -0.00894895220103294,
+   "nb_ci95": [
+    -0.010071411259601112,
+    -0.007826493142464768
+   ],
+   "pooled": {
+    "a": 0.6709982588561231,
+    "b": 0.679944480335614,
+    "est": -0.008946221479490979,
+    "ci95": [
+     -0.009503587906682842,
+     -0.008387537194441446
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.008458494156500688,
+     "a": 0.6712340489850108,
+     "b": 0.6796942364833232
+    },
+    "1": {
+     "diff": -0.008417453166424888,
+     "a": 0.671847508319325,
+     "b": 0.6802678925302433
+    },
+    "2": {
+     "diff": -0.00871121231252306,
+     "a": 0.6710203650792308,
+     "b": 0.6797285617543655
+    },
+    "3": {
+     "diff": -0.009778595826711424,
+     "a": 0.6696405638317535,
+     "b": 0.6794237228867451
+    },
+    "4": {
+     "diff": -0.009379005543004634,
+     "a": 0.6712355090340756,
+     "b": 0.6806138726691962
+    }
+   }
+  },
+  "II-09": {
+   "desc": "member5 vs full a8, NMF warm gap gender",
+   "mode": "pooled",
+   "estimate": -0.007459717788453779,
+   "nb_mean": -0.007462758600547149,
+   "nb_ci95": [
+    -0.00871966316488264,
+    -0.006205854036211659
+   ],
+   "pooled": {
+    "a": 0.03428808730197597,
+    "b": 0.041747805090429746,
+    "est": -0.007459717788453779,
+    "ci95": [
+     -0.008708907337220479,
+     -0.006234221435548727
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.008065056355234378,
+     "a": 0.03146062347722689,
+     "b": 0.03951653939634869
+    },
+    "1": {
+     "diff": -0.007602336492636452,
+     "a": 0.03644540182231559,
+     "b": 0.0440528666549278
+    },
+    "2": {
+     "diff": -0.007721411509670154,
+     "a": 0.031055266857313968,
+     "b": 0.03876930932852596
+    },
+    "3": {
+     "diff": -0.007622802206272721,
+     "a": 0.03652746104214921,
+     "b": 0.044146467560970626
+    },
+    "4": {
+     "diff": -0.006302186438922036,
+     "a": 0.036009797107679375,
+     "b": 0.04228997084542019
+    }
+   }
+  },
+  "II-10": {
+   "desc": "member5 vs full a8, SVD cold MAE",
+   "mode": "pooled",
+   "estimate": -0.01932217462574648,
+   "nb_mean": -0.019377868043647932,
+   "nb_ci95": [
+    -0.02644794872921509,
+    -0.012307787358080774
+   ],
+   "pooled": {
+    "a": 0.7841433123638132,
+    "b": 0.8034654869895597,
+    "est": -0.01932217462574648,
+    "ci95": [
+     -0.02179295484974057,
+     -0.01686102788459884
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.02085594112652041,
+     "a": 0.7902577864146151,
+     "b": 0.8110874941475454
+    },
+    "1": {
+     "diff": -0.018347941412784084,
+     "a": 0.7792083958719724,
+     "b": 0.7975378231369212
+    },
+    "2": {
+     "diff": -0.019766431687438305,
+     "a": 0.7828966763005805,
+     "b": 0.8026582098594474
+    },
+    "3": {
+     "diff": -0.013768523707963524,
+     "a": 0.7810229166534133,
+     "b": 0.7947605787611423
+    },
+    "4": {
+     "diff": -0.02415050228353333,
+     "a": 0.7868660049595148,
+     "b": 0.8110361102267486
+    }
+   }
+  },
+  "II-11": {
+   "desc": "member5 vs full a8, NMF cold MAE",
+   "mode": "pooled",
+   "estimate": -0.014933949317364248,
+   "nb_mean": -0.014977385043048755,
+   "nb_ci95": [
+    -0.018784437628040742,
+    -0.011170332458056768
+   ],
+   "pooled": {
+    "a": 0.7894224272333038,
+    "b": 0.804356376550668,
+    "est": -0.014933949317364248,
+    "ci95": [
+     -0.01656374363140557,
+     -0.013299043093542184
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.014692383690445003,
+     "a": 0.7965490352326402,
+     "b": 0.8112261921706732
+    },
+    "1": {
+     "diff": -0.014902284114596152,
+     "a": 0.7854296938792659,
+     "b": 0.8003142857999256
+    },
+    "2": {
+     "diff": -0.014763725103169803,
+     "a": 0.7870233517857387,
+     "b": 0.8017807277528363
+    },
+    "3": {
+     "diff": -0.012399340459186682,
+     "a": 0.7821495898322657,
+     "b": 0.7945496072265487
+    },
+    "4": {
+     "diff": -0.01812919184784613,
+     "a": 0.7956113119840917,
+     "b": 0.8137439912695468
+    }
+   }
+  },
+  "II-12": {
+   "desc": "NMF profil penuh vs Default a8, MAE",
+   "mode": "pooled",
+   "estimate": -0.012938938134538058,
+   "nb_mean": -0.012976680583793624,
+   "nb_ci95": [
+    -0.014667937437639606,
+    -0.011285423729947642
+   ],
+   "pooled": {
+    "a": 0.804356376550668,
+    "b": 0.8172953146852061,
+    "est": -0.012938938134538058,
+    "ci95": [
+     -0.014524988365186559,
+     -0.011374490049711361
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": -0.012172210584915761,
+     "a": 0.8112261921706732,
+     "b": 0.8233873758294304
+    },
+    "1": {
+     "diff": -0.012662266198248014,
+     "a": 0.8003142857999256,
+     "b": 0.8129686739153767
+    },
+    "2": {
+     "diff": -0.013629155691200072,
+     "a": 0.8017807277528363,
+     "b": 0.8154033447568757
+    },
+    "3": {
+     "diff": -0.012205453548017461,
+     "a": 0.7945496072265487,
+     "b": 0.8067287130446279
+    },
+    "4": {
+     "diff": -0.014214316896586815,
+     "a": 0.8137439912695468,
+     "b": 0.8279756258144928
+    }
+   }
+  },
+  "II-13": {
+   "desc": "NMF profil penuh vs Default a1, gap gender",
+   "mode": "pooled",
+   "estimate": 0.03776963101010222,
+   "nb_mean": 0.03543326322920021,
+   "nb_ci95": [
+    0.027242521087019293,
+    0.04362400537138112
+   ],
+   "pooled": {
+    "a": 0.06386032727720159,
+    "b": 0.026090696267099367,
+    "est": 0.03776963101010222,
+    "ci95": [
+     0.03367882655440042,
+     0.04194416288493199
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.030694327689219272,
+     "a": 0.05286113774655865,
+     "b": 0.020591917418865124
+    },
+    "1": {
+     "diff": 0.03512847573471212,
+     "a": 0.04908856571052733,
+     "b": 0.0038938666772184716
+    },
+    "2": {
+     "diff": 0.034912165591156445,
+     "a": 0.06323002996097682,
+     "b": 0.027849043142198937
+    },
+    "3": {
+     "diff": 0.033796718938994136,
+     "a": 0.07635266644516625,
+     "b": 0.04251775213705411
+    },
+    "4": {
+     "diff": 0.042634628191919086,
+     "a": 0.07824003641187882,
+     "b": 0.03551394781182482
+    }
+   }
+  },
+  "II-14": {
+   "desc": "NMF profil penuh vs Default a8, gap gender",
+   "mode": "pooled",
+   "estimate": 0.0266911052483213,
+   "nb_mean": 0.02432270221119236,
+   "nb_ci95": [
+    0.014990442427455437,
+    0.03365496199492928
+   ],
+   "pooled": {
+    "a": 0.05300451616558255,
+    "b": 0.02631341091726125,
+    "est": 0.0266911052483213,
+    "ci95": [
+     0.023449184310591387,
+     0.029922678799173506
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.022725994126773386,
+     "a": 0.04402314299605081,
+     "b": 0.019485193955538938
+    },
+    "1": {
+     "diff": 0.020515631988370298,
+     "a": 0.03435483838537634,
+     "b": 0.0042865597281757095
+    },
+    "2": {
+     "diff": 0.02394251663809785,
+     "a": 0.0525791743421502,
+     "b": 0.028179430390975146
+    },
+    "3": {
+     "diff": 0.02144795489962386,
+     "a": 0.06492200802751891,
+     "b": 0.04346492306105387
+    },
+    "4": {
+     "diff": 0.03298141340309641,
+     "a": 0.06926369897108431,
+     "b": 0.03615671807508791
+    }
+   }
+  },
+  "II-15": {
+   "desc": "dengan vs tanpa pekerjaan a8, SVD MAE",
+   "mode": "pooled",
+   "estimate": 0.005972534062966495,
+   "nb_mean": 0.005972429622064913,
+   "nb_ci95": [
+    0.004684424957856424,
+    0.007260434286273402
+   ],
+   "pooled": {
+    "a": 0.679944480335614,
+    "b": 0.6739719462726476,
+    "est": 0.005972534062966495,
+    "ci95": [
+     0.005668075301634568,
+     0.006277860128058921
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.005300186040199021,
+     "a": 0.6796942364833232,
+     "b": 0.6743893151081966
+    },
+    "1": {
+     "diff": 0.00616549540667644,
+     "a": 0.6802678925302433,
+     "b": 0.674102201395471
+    },
+    "2": {
+     "diff": 0.0059614125246142775,
+     "a": 0.6797285617543655,
+     "b": 0.6737683939581622
+    },
+    "3": {
+     "diff": 0.007024837322313317,
+     "a": 0.6794237228867451,
+     "b": 0.6723971023190773
+    },
+    "4": {
+     "diff": 0.005410216816521511,
+     "a": 0.6806138726691962,
+     "b": 0.6752020735819921
+    }
+   }
+  },
+  "II-16": {
+   "desc": "dengan vs tanpa pekerjaan a8, NMF MAE",
+   "mode": "pooled",
+   "estimate": 0.006682596771823035,
+   "nb_mean": 0.0066823250091675584,
+   "nb_ci95": [
+    0.006220420804837025,
+    0.007144229213498092
+   ],
+   "pooled": {
+    "a": 0.6823683775325274,
+    "b": 0.6756857807607044,
+    "est": 0.006682596771823035,
+    "ci95": [
+     0.006442419442564967,
+     0.006924977048464909
+    ],
+    "p": 0.0002
+   },
+   "per_fold": {
+    "0": {
+     "diff": 0.006697738429333809,
+     "a": 0.682147154615487,
+     "b": 0.6754457372593594
+    },
+    "1": {
+     "diff": 0.006590318943288448,
+     "a": 0.6830916422712116,
+     "b": 0.6765009924921377
+    },
+    "2": {
+     "diff": 0.006537163790517693,
+     "a": 0.6824234265568432,
+     "b": 0.6758879422128001
+    },
+    "3": {
+     "diff": 0.007102765891775869,
+     "a": 0.6817286506334448,
+     "b": 0.6746234601964217
+    },
+    "4": {
+     "diff": 0.006483637990921972,
+     "a": 0.6824464056352807,
+     "b": 0.6759657185646343
+    }
+   }
+  }
+ },
+ "raw": {
+  "TableI|warm|SVD": {
+   "mae": 0.6700006779798106,
+   "gap_gender": 0.0349407066784726,
+   "gap_age_ref": 0.06502491937124277,
+   "gap_occ": 0.03315437086102724,
+   "group_mae": {
+    "gender": {
+     "F": 0.6963323961830317,
+     "M": 0.6613916895045591
+    },
+    "age_group": {
+     "Under 18": 0.7335278804630522,
+     "56+": 0.6549870822234766,
+     "25-34": 0.6685029610918094,
+     "45-49": 0.6536519645863481,
+     "50-55": 0.652727660843464,
+     "35-44": 0.6573060431560103,
+     "18-24": 0.695018673421028
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.6982205030863616,
+     "Tidak terklasifikasi": 0.6596717019610777,
+     "Keahlian tinggi": 0.6650661322253344,
+     "Tidak bekerja": 0.6801520358437977,
+     "Keahlian menengah": 0.6664963610862458
+    }
+   }
+  },
+  "TableI|warm|NMF": {
+   "mae": 0.670586446247989,
+   "gap_gender": 0.03514958687168257,
+   "gap_age_ref": 0.0698369485475484,
+   "gap_occ": 0.03428715483396916,
+   "group_mae": {
+    "gender": {
+     "F": 0.6970755789659323,
+     "M": 0.6619259920942497
+    },
+    "age_group": {
+     "Under 18": 0.7384817466960669,
+     "56+": 0.654965779030635,
+     "25-34": 0.6686447981485185,
+     "45-49": 0.6542613908689292,
+     "50-55": 0.6540333666222921,
+     "35-44": 0.6577661170809199,
+     "18-24": 0.6958830151698815
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.699821448434952,
+     "Tidak terklasifikasi": 0.6590274813185061,
+     "Keahlian tinggi": 0.6655342936009828,
+     "Tidak bekerja": 0.6834852164978832,
+     "Keahlian menengah": 0.6671738217254374
+    }
+   }
+  },
+  "TableI|warm|baseline": {
+   "mae": 0.7193250541239551,
+   "gap_gender": 0.028324732179151546,
+   "gap_age_ref": 0.09539018944518407,
+   "gap_occ": 0.0487169109838127,
+   "group_mae": {
+    "gender": {
+     "F": 0.7406708978925544,
+     "M": 0.7123461657134028
+    },
+    "age_group": {
+     "Under 18": 0.814831693442933,
+     "56+": 0.6915250201979023,
+     "25-34": 0.719441503997749,
+     "45-49": 0.694985304727972,
+     "50-55": 0.691422325169601,
+     "35-44": 0.6993956368014428,
+     "18-24": 0.7545087817056417
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.7586770836325258,
+     "Tidak terklasifikasi": 0.7066706671895501,
+     "Keahlian tinggi": 0.7131383438351708,
+     "Tidak bekerja": 0.7300141495135303,
+     "Keahlian menengah": 0.7099601726487131
+    }
+   }
+  },
+  "TableI|cold|SVD": {
+   "mae": 0.7908418202030522,
+   "gap_gender": 0.020448684515675608,
+   "gap_age_ref": 0.11286969835380456,
+   "gap_occ": 0.06237617296643516,
+   "group_mae": {
+    "gender": {
+     "F": 0.8062521839157325,
+     "M": 0.7858034994000569
+    },
+    "age_group": {
+     "Under 18": 0.9018752674718075,
+     "56+": 0.7734724002378758,
+     "25-34": 0.7890055691180029,
+     "45-49": 0.7631442290075486,
+     "50-55": 0.7660848272341764,
+     "35-44": 0.7651087895391344,
+     "18-24": 0.8323084124399763
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.8411133780721493,
+     "Tidak terklasifikasi": 0.7860983938525762,
+     "Keahlian tinggi": 0.7787372051057141,
+     "Tidak bekerja": 0.8054634660487622,
+     "Keahlian menengah": 0.7796965448510266
+    }
+   }
+  },
+  "TableI|cold|NMF": {
+   "mae": 0.8101852516046802,
+   "gap_gender": 0.02626775003510695,
+   "gap_age_ref": 0.12292452124924313,
+   "gap_occ": 0.06288712310351363,
+   "group_mae": {
+    "gender": {
+     "F": 0.8299809299841114,
+     "M": 0.8037131799490045
+    },
+    "age_group": {
+     "Under 18": 0.927658730552774,
+     "56+": 0.803809216601631,
+     "25-34": 0.8047342093035309,
+     "45-49": 0.7843572533950385,
+     "50-55": 0.7936845768499513,
+     "35-44": 0.7868546970604533,
+     "18-24": 0.8494469851252818
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.8598268681783992,
+     "Tidak terklasifikasi": 0.805139523327229,
+     "Keahlian tinggi": 0.7969397450748855,
+     "Tidak bekerja": 0.8262499726373214,
+     "Keahlian menengah": 0.804807640339554
+    }
+   }
+  },
+  "TableI|cold|baseline": {
+   "mae": 0.7804434166232775,
+   "gap_gender": 0.018669800414242377,
+   "gap_age_ref": 0.10671817777998693,
+   "gap_occ": 0.06097456653315225,
+   "group_mae": {
+    "gender": {
+     "F": 0.7945131928284938,
+     "M": 0.7758433924142514
+    },
+    "age_group": {
+     "Under 18": 0.8858968553125677,
+     "56+": 0.7586845120183582,
+     "25-34": 0.7791786775325807,
+     "45-49": 0.7562109118530905,
+     "50-55": 0.7536517282702508,
+     "35-44": 0.7558282304934983,
+     "18-24": 0.8204456743912609
+    },
+    "occ_group": {
+     "Pelajar/mahasiswa": 0.8275391880716707,
+     "Tidak terklasifikasi": 0.7772342047344496,
+     "Keahlian tinggi": 0.7691758961469769,
+     "Tidak bekerja": 0.7978532094912294,
+     "Keahlian menengah": 0.7665646215385185
+    }
+   }
+  },
+  "TableI|foldmean|SVD|rmse": 0.8541396055956625,
+  "TableI|foldmean|NMF|rmse": 0.8472263052919647,
+  "TableI|foldmean|SVD|p10": 0.07134775882326685,
+  "TableI|foldmean|NMF|p10": 0.10422971234461831
+ },
+ "text": {
+  "IV.A cold MAE SVD-NMF": {
+   "pooled": {
+    "a": 0.7908418202030522,
+    "b": 0.8101852516046802,
+    "est": -0.019343431401628086,
+    "ci95": [
+     -0.02137187968454487,
+     -0.017278623701677286
+    ],
+    "p": 0.0002
+   },
+   "nb": {
+    "mean": -0.019393732514616513,
+    "t": -9.387803945143364,
+    "p": 0.0007173595924080451,
+    "ci95": [
+     -0.025129433220166347,
+     -0.01365803180906668
+    ],
+    "n_folds": 5
+   }
+  },
+  "IV.D member-only vs full, cold MAE": {
+   "SVD|member5": {
+    "per_alpha": {
+     "1": -0.028183177610815013,
+     "2": -0.020564925372674736,
+     "4": -0.017763785332293947,
+     "8": -0.01932217462574648
+    },
+    "range_reduction": [
+     0.017763785332293947,
+     0.028183177610815013
+    ]
+   },
+   "SVD|membermean": {
+    "per_alpha": {
+     "1": -0.020796781905809247,
+     "2": -0.012922946128890556,
+     "4": -0.010255887357078164,
+     "8": -0.011656733273614384
+    },
+    "range_reduction": [
+     0.010255887357078164,
+     0.020796781905809247
+    ]
+   },
+   "NMF|member5": {
+    "per_alpha": {
+     "1": -0.02092903245224309,
+     "2": -0.017674603814065826,
+     "4": -0.01619751670179359,
+     "8": -0.014933949317364248
+    },
+    "range_reduction": [
+     0.014933949317364248,
+     0.02092903245224309
+    ]
+   },
+   "NMF|membermean": {
+    "per_alpha": {
+     "1": -0.016697065059076754,
+     "2": -0.014313807250515787,
+     "4": -0.013539271780311224,
+     "8": -0.012774526111744011
+    },
+    "range_reduction": [
+     0.012774526111744011,
+     0.016697065059076754
+    ]
+   }
+  },
+  "IV.C levels": {
+   "SVD|full|a1": {
+    "A_alpha": 0.046421688888202556,
+    "median_w_u": 0.1541880341880342,
+    "cos_F_M": -0.9517193627574354
+   },
+   "SVD|member5|a8": {
+    "A_alpha": -0.005250522667956769,
+    "median_w_u": 0.2380990099009901,
+    "cos_F_M": 0.9652969154800755
+   },
+   "NMF|full|a1": {
+    "A_alpha": 0.0778590295363979,
+    "median_w_u": 0.1541880341880342,
+    "cos_F_M": 0.0002411372975549138
+   },
+   "NMF|member5|a8": {
+    "A_alpha": 0.00048451966666930856,
+    "median_w_u": 0.2380990099009901,
+    "cos_F_M": 0.9822269454997373
+   }
+  }
+ }
+}

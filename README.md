@@ -4,6 +4,38 @@ Kode dan bukti eksperimen untuk Tugas Akhir **"Analisis Bias Demografis pada SVD
 
 > **Versi yang dirujuk Buku TA:** *tag* [`buku-ta-v1`](https://github.com/Fall-Llihc/SVD-NMF-BTSITC2026/tree/buku-ta-v1). Cabang `main` bisa berubah sesudah tanggal itu.
 
+> **Version cited by the BTS-I2C 2026 camera-ready paper:** tag [`bts-i2c-2026`](https://github.com/Fall-Llihc/SVD-NMF-BTSITC2026/tree/bts-i2c-2026). See the English section below.
+
+---
+
+## BTS-I2C 2026 paper: additional checks (English)
+
+This repository also holds the code and outputs of the paper *"Effects of Demographic Encoding and Algorithm Choice on Demographic Bias in SVD and NMF Recommender Systems"* (2026 3rd BTS-I2C, EDAS paper 1571382622). The camera-ready version adds checks requested in the review. Their code is in `revisi_camready/` and their outputs are in `outputs/revisi_camready/` and `outputs/cache_revisi/`. The thesis version under tag `buku-ta-v1` is not changed by these additions.
+
+| Paper | Check | Code | Outputs |
+|---|---|---|---|
+| Sec. III-B, Table I (row "SVD, no bias") | SVD without bias terms (`biased=False`), tuned at k = 20 on the fold 0 validation split with the SVD grid | `revisi_camready/t_tuning.py` (T1) | `outputs/revisi_camready/T1/` |
+| Table I (row "SVD, no bias"), Sec. IV-A | Cells at α = 0 for both user paths and 5 folds; inference against NMF and biased SVD | `revisi_camready/t2_cells_svdnb.py` (T2), `revisi_camready/t3_infer_svdnb.py` (T3) | `outputs/cache_revisi/` (10 cells), `outputs/revisi_camready/T3/` |
+| Table I (rows "SVD k=200", "NMF k=20"), Sec. IV-A | SVD vs. NMF at the same number of factors (k = 20 and k = 200) | `revisi_camready/r1_matched_k.py` (R1) | `outputs/revisi_camready/R1/` |
+| Sec. III-C | Tuning repeated on the training part of folds 1 to 4 at the selected k | `revisi_camready/t_tuning.py` (T4) | `outputs/revisi_camready/T4/` |
+| Sec. IV-C | Full vs. member5 encoding at matched numbers of pseudo-ratings | `revisi_camready/r4_weight_matched.py` (R4) | `outputs/revisi_camready/R4/` |
+| Tables I-II, Sec. IV-A | Recomputation of printed numbers (rounding corrections) | `revisi_camready/r5_raw_values.py` (R5) | `outputs/revisi_camready/R5/` |
+| Not reported in the paper | Fold 0 sensitivity, flatness of the tuning optimum | `r2_fold0.py` (R2), `r3_tuning.py` (R3) | `outputs/revisi_camready/R2/`, `R3/` |
+
+Inference follows the paper: pooled user-level bootstrap with the same weights as `src/pooled.py` (B = 9999), Nadeau-Bengio corrected t-test over the 5 fold estimates, and Holm correction per family. Differences in the paper text are means over the five folds; Table I gives pooled estimates.
+
+Run from the repository root with MovieLens 1M in `data/ml-1m/`:
+
+```bash
+python -m revisi_camready.run_revisi --only R1 R2 R3 R4 R5   # recall only, no training
+python -m revisi_camready.run_revisi --only T1 T2 T3         # SVD without bias terms
+python -m revisi_camready.run_revisi --only T4               # tuning within folds 1-4 (long)
+```
+
+R1 to R5 only read `outputs/cache_v3.3/`. T1, T2, and T4 train new models. Cells of SVD without bias terms are written to `outputs/cache_revisi/`, never to `outputs/cache_v3.3/`, because the cache file name does not encode the bias setting. Every run appends its status, environment, and a check of protected files to `outputs/revisi_camready/manifest.json`.
+
+Environment of the revision runs (16 Dec 2026, from `manifest.json`): Windows 11, Python 3.14.7, NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1, scikit-surprise 1.1.5. Run times: R1 to R5 26 s, T1 870 s, T2 470 s, T3 3 s, T4 15,267 s. The main experiment (700 cells) used Python 3.11.18, as described under *Persiapan* below. Console logs of the revision runs are not included because they contain local paths.
+
 ---
 
 ## Ringkasan

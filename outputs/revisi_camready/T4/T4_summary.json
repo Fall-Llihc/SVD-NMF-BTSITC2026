@@ -1,0 +1,202 @@
+{
+ "folds": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "k_selected": {
+  "SVD": 20,
+  "NMF": 200
+ },
+ "per_model": {
+  "SVD": {
+   "fold0_hp": {
+    "reg_all": 0.05,
+    "lr_all": 0.0025,
+    "n_epochs": 160
+   },
+   "per_fold": {
+    "1": {
+     "best": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.0025,
+       "n_epochs": 160
+      },
+      "val_MAE": 0.6713350292843313
+     },
+     "second": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.005,
+       "n_epochs": 80
+      },
+      "val_MAE": 0.671700054133224
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.00036502484889266995
+    },
+    "2": {
+     "best": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.0025,
+       "n_epochs": 160
+      },
+      "val_MAE": 0.6737323373432704
+     },
+     "second": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.005,
+       "n_epochs": 80
+      },
+      "val_MAE": 0.6740363399950955
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.0003040026518250638
+    },
+    "3": {
+     "best": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.0025,
+       "n_epochs": 160
+      },
+      "val_MAE": 0.6730373470291896
+     },
+     "second": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.005,
+       "n_epochs": 80
+      },
+      "val_MAE": 0.6734973939759533
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.0004600469467637147
+    },
+    "4": {
+     "best": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.0025,
+       "n_epochs": 160
+      },
+      "val_MAE": 0.6767156331545732
+     },
+     "second": {
+      "hp": {
+       "reg_all": 0.05,
+       "lr_all": 0.005,
+       "n_epochs": 80
+      },
+      "val_MAE": 0.6771255299777195
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.00040989682314629405
+    }
+   },
+   "all_same": true,
+   "cells_to_retrain_if_reported": []
+  },
+  "NMF": {
+   "fold0_hp": {
+    "reg_pu": 0.06,
+    "reg_qi": 0.06,
+    "n_epochs": 400
+   },
+   "per_fold": {
+    "1": {
+     "best": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 400
+      },
+      "val_MAE": 0.6732045784074518
+     },
+     "second": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 300
+      },
+      "val_MAE": 0.6739346392063922
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.0007300607989403352
+    },
+    "2": {
+     "best": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 400
+      },
+      "val_MAE": 0.6744214331518491
+     },
+     "second": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 300
+      },
+      "val_MAE": 0.6751297481667138
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.00070831501486468
+    },
+    "3": {
+     "best": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 400
+      },
+      "val_MAE": 0.674867330587135
+     },
+     "second": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 300
+      },
+      "val_MAE": 0.6756660292051445
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.000798698618009519
+    },
+    "4": {
+     "best": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 400
+      },
+      "val_MAE": 0.6772377740575624
+     },
+     "second": {
+      "hp": {
+       "reg_pu": 0.06,
+       "reg_qi": 0.06,
+       "n_epochs": 300
+      },
+      "val_MAE": 0.6778893295587273
+     },
+     "same_as_fold0": true,
+     "best_minus_second": 0.0006515555011649132
+    }
+   },
+   "all_same": true,
+   "cells_to_retrain_if_reported": []
+  }
+ },
+ "quick": false,
+ "seconds_total": 15266.724959850311,
+ "interpretation": {
+  "SVD": "hasil jalur pengguna lama pada k terpilih identik dengan nested tuning",
+  "NMF": "hasil jalur pengguna lama pada k terpilih identik dengan nested tuning"
+ }
+}

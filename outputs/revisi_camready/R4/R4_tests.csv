@@ -1,0 +1,13 @@
+family,a,b,metric,pooled_a,pooled_b,pooled_est,pooled_ci_lo,pooled_ci_hi,p_holm_pooled,nb_mean,nb_ci_lo,nb_ci_hi,p_holm_nb,grade,equiv_delta,equivalent
+R4,warm|SVD|k20|a1|full,warm|SVD|k20|a4|member5,amp_gender,,,,,,,0.050742,0.039366,0.062118,0.002199,NB-saja signifikan,,
+R4,warm|SVD|k20|a1|full,warm|SVD|k20|a4|member5,mae,0.671289,0.670765,0.000525,0.000173,0.000878,0.010200,0.000523,-0.000004,0.001049,0.102157,B,,
+R4,warm|SVD|k20|a1|full,warm|SVD|k20|a4|member5,gap_gender,0.035267,0.034564,0.000703,-0.000173,0.001563,0.112400,0.000705,-0.000014,0.001424,0.102157,-,,
+R4,warm|NMF|k200|a1|full,warm|NMF|k200|a4|member5,amp_gender,,,,,,,0.077164,0.070382,0.083945,0.000072,NB-saja signifikan,,
+R4,warm|NMF|k200|a1|full,warm|NMF|k200|a4|member5,mae,0.670543,0.670893,-0.000350,-0.000595,-0.000113,0.010200,-0.000350,-0.000457,-0.000243,0.004827,A,,
+R4,warm|NMF|k200|a1|full,warm|NMF|k200|a4|member5,gap_gender,0.035924,0.034531,0.001393,0.000815,0.001978,0.001600,0.001389,0.000996,0.001782,0.004231,A,,
+R4,warm|SVD|k20|a2|full,warm|SVD|k20|a8|member5,amp_gender,,,,,,,0.054654,0.042310,0.066999,0.002199,NB-saja signifikan,,
+R4,warm|SVD|k20|a2|full,warm|SVD|k20|a8|member5,mae,0.673700,0.670998,0.002702,0.002272,0.003130,0.001600,0.002701,0.001737,0.003665,0.007367,A,,
+R4,warm|SVD|k20|a2|full,warm|SVD|k20|a8|member5,gap_gender,0.036657,0.034457,0.002200,0.001150,0.003270,0.001600,0.002203,0.001287,0.003119,0.007840,A,,
+R4,warm|NMF|k200|a2|full,warm|NMF|k200|a8|member5,amp_gender,,,,,,,0.087522,0.079029,0.096014,0.000098,NB-saja signifikan,,
+R4,warm|NMF|k200|a2|full,warm|NMF|k200|a8|member5,mae,0.672256,0.671347,0.000910,0.000605,0.001210,0.001600,0.000911,0.000579,0.001242,0.007367,A,,
+R4,warm|NMF|k200|a2|full,warm|NMF|k200|a8|member5,gap_gender,0.037246,0.034288,0.002958,0.002226,0.003701,0.001600,0.002955,0.002528,0.003382,0.000431,A,,

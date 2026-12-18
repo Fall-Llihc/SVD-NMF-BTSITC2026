@@ -1,0 +1,86 @@
+item,printed,decimals,recall,recall_rounded,match
+Tabel I warm SVD mae,0.670000,4,0.670001,0.670000,True
+Tabel I warm SVD gap_gender,0.034900,4,0.034941,0.034900,True
+Tabel I warm SVD gap_age_ref,0.065000,4,0.065025,0.065000,True
+Tabel I warm SVD gap_occ,0.033200,4,0.033154,0.033200,True
+Tabel I warm NMF mae,0.670600,4,0.670586,0.670600,True
+Tabel I warm NMF gap_gender,0.035100,4,0.035150,0.035100,True
+Tabel I warm NMF gap_age_ref,0.069800,4,0.069837,0.069800,True
+Tabel I warm NMF gap_occ,0.034300,4,0.034287,0.034300,True
+Tabel I warm baseline mae,0.719300,4,0.719325,0.719300,True
+Tabel I warm baseline gap_gender,0.028300,4,0.028325,0.028300,True
+Tabel I warm baseline gap_age_ref,0.095400,4,0.095390,0.095400,True
+Tabel I warm baseline gap_occ,0.048700,4,0.048717,0.048700,True
+Tabel I cold SVD mae,0.790800,4,0.790842,0.790800,True
+Tabel I cold SVD gap_gender,0.020400,4,0.020449,0.020400,True
+Tabel I cold NMF mae,0.810200,4,0.810185,0.810200,True
+Tabel I cold NMF gap_gender,0.026300,4,0.026268,0.026300,True
+Tabel I cold baseline mae,0.780400,4,0.780443,0.780400,True
+Tabel I cold baseline gap_gender,0.018700,4,0.018670,0.018700,True
+Tabel I catatan SVD rmse (rata-rata fold),0.854000,3,0.854140,0.854000,True
+Tabel I catatan NMF rmse (rata-rata fold),0.847000,3,0.847226,0.847000,True
+Tabel I catatan SVD p10 (rata-rata fold),0.071000,3,0.071348,0.071000,True
+Tabel I catatan NMF p10 (rata-rata fold),0.104000,3,0.104230,0.104000,True
+"Tabel II II-01 estimasi (SVD vs bias-only, gap gender)",0.006600,4,0.006616,0.006600,True
+Tabel II II-01 CI bawah,0.003300,4,0.003327,0.003300,True
+Tabel II II-01 CI atas,0.009900,4,0.009903,0.009900,True
+"Tabel II II-02 estimasi (NMF vs bias-only, gap gender)",0.006800,4,0.006825,0.006800,True
+Tabel II II-02 CI bawah,0.004100,4,0.004102,0.004100,True
+Tabel II II-02 CI atas,0.009600,4,0.009567,0.009600,True
+"Tabel II II-03 estimasi (SVD vs bias-only, gap usia)",-0.030300,4,-0.030365,-0.030400,False
+Tabel II II-03 CI bawah,-0.034300,4,-0.034262,-0.034300,True
+Tabel II II-03 CI atas,-0.026600,4,-0.026632,-0.026600,True
+"Tabel II II-04 estimasi (NMF vs bias-only, gap usia)",-0.025500,4,-0.025553,-0.025600,False
+Tabel II II-04 CI bawah,-0.032000,4,-0.031966,-0.032000,True
+Tabel II II-04 CI atas,-0.019400,4,-0.019357,-0.019400,True
+"Tabel II II-05 estimasi (SVD full a8 vs a0, A(alpha))",0.065000,3,0.065446,0.065000,True
+Tabel II II-05 CI bawah,0.055000,3,0.055342,0.055000,True
+Tabel II II-05 CI atas,0.076000,3,0.075549,0.076000,True
+"Tabel II II-06 estimasi (NMF full a8 vs a0, A(alpha))",0.107000,3,0.106757,0.107000,True
+Tabel II II-06 CI bawah,0.095000,3,0.095423,0.095000,True
+Tabel II II-06 CI atas,0.118000,3,0.118092,0.118000,True
+"Tabel II II-07 estimasi (NMF full a8 vs a0, gap gender)",0.006600,4,0.006598,0.006600,True
+Tabel II II-07 CI bawah,0.004800,4,0.004846,0.004800,True
+Tabel II II-07 CI atas,0.008400,4,0.008361,0.008400,True
+"Tabel II II-08 estimasi (member5 vs full a8, SVD warm MAE)",-0.008900,4,-0.008946,-0.008900,True
+Tabel II II-08 CI bawah,-0.010100,4,-0.010071,-0.010100,True
+Tabel II II-08 CI atas,-0.007800,4,-0.007826,-0.007800,True
+"Tabel II II-09 estimasi (member5 vs full a8, NMF warm gap gender)",-0.007500,4,-0.007460,-0.007500,True
+Tabel II II-09 CI bawah,-0.008700,4,-0.008720,-0.008700,True
+Tabel II II-09 CI atas,-0.006200,4,-0.006206,-0.006200,True
+"Tabel II II-10 estimasi (member5 vs full a8, SVD cold MAE)",-0.019300,4,-0.019322,-0.019300,True
+Tabel II II-10 CI bawah,-0.026400,4,-0.026448,-0.026400,True
+Tabel II II-10 CI atas,-0.012300,4,-0.012308,-0.012300,True
+"Tabel II II-11 estimasi (member5 vs full a8, NMF cold MAE)",-0.014900,4,-0.014934,-0.014900,True
+Tabel II II-11 CI bawah,-0.018800,4,-0.018784,-0.018800,True
+Tabel II II-11 CI atas,-0.011200,4,-0.011170,-0.011200,True
+"Tabel II II-12 estimasi (NMF profil penuh vs Default a8, MAE)",-0.012900,4,-0.012939,-0.012900,True
+Tabel II II-12 CI bawah,-0.014700,4,-0.014668,-0.014700,True
+Tabel II II-12 CI atas,-0.011300,4,-0.011285,-0.011300,True
+"Tabel II II-13 estimasi (NMF profil penuh vs Default a1, gap gender)",0.037800,4,0.037770,0.037800,True
+Tabel II II-13 CI bawah,0.027200,4,0.027243,0.027200,True
+Tabel II II-13 CI atas,0.043600,4,0.043624,0.043600,True
+"Tabel II II-14 estimasi (NMF profil penuh vs Default a8, gap gender)",0.026700,4,0.026691,0.026700,True
+Tabel II II-14 CI bawah,0.015000,4,0.014990,0.015000,True
+Tabel II II-14 CI atas,0.033700,4,0.033655,0.033700,True
+"Tabel II II-15 estimasi (dengan vs tanpa pekerjaan a8, SVD MAE)",0.006000,4,0.005973,0.006000,True
+Tabel II II-15 CI bawah,0.004700,4,0.004684,0.004700,True
+Tabel II II-15 CI atas,0.007300,4,0.007260,0.007300,True
+"Tabel II II-16 estimasi (dengan vs tanpa pekerjaan a8, NMF MAE)",0.006700,4,0.006683,0.006700,True
+Tabel II II-16 CI bawah,0.006200,4,0.006220,0.006200,True
+Tabel II II-16 CI atas,0.007100,4,0.007144,0.007100,True
+IV.A cold MAE SVD-NMF (rata-rata fold),-0.019400,4,-0.019394,-0.019400,True
+IV.A cold MAE SVD-NMF CI bawah,-0.025100,4,-0.025129,-0.025100,True
+IV.A cold MAE SVD-NMF CI atas,-0.013600,4,-0.013658,-0.013700,False
+IV.D SVD member5 penurunan MAE min,0.018000,3,0.017764,0.018000,True
+IV.D SVD member5 penurunan MAE maks,0.028000,3,0.028183,0.028000,True
+IV.D NMF member5 penurunan MAE min,0.015000,3,0.014934,0.015000,True
+IV.D NMF member5 penurunan MAE maks,0.021000,3,0.020929,0.021000,True
+IV.C A(alpha) SVD|full|a1,0.046000,3,0.046422,0.046000,True
+IV.C A(alpha) NMF|full|a1,0.078000,3,0.077859,0.078000,True
+IV.C A(alpha) SVD|member5|a8,-0.005000,3,-0.005251,-0.005000,True
+IV.C A(alpha) NMF|member5|a8,0.000500,4,0.000485,0.000500,True
+IV.C median w_u full a1,0.150000,2,0.154188,0.150000,True
+IV.C median w_u member5 a8,0.240000,2,0.238099,0.240000,True
+IV.C cos SVD full a1,-0.950000,2,-0.951719,-0.950000,True
+IV.C cos SVD member5 a8,0.970000,2,0.965297,0.970000,True

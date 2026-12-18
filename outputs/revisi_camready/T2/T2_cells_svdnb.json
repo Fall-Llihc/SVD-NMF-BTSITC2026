@@ -1,0 +1,114 @@
+{
+ "computed": 10,
+ "from_cache": 0,
+ "checks": [
+  {
+   "path": "warm",
+   "fold": 0,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.6718118290633771,
+   "gap_gender": 0.031007490656028924,
+   "seconds": 68.39646315574646
+  },
+  {
+   "path": "cold",
+   "fold": 0,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.8164577123829442,
+   "gap_gender": 0.019999613067478772,
+   "seconds": 24.44650363922119
+  },
+  {
+   "path": "warm",
+   "fold": 1,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.6734475326031695,
+   "gap_gender": 0.0371239307594341,
+   "seconds": 67.9137978553772
+  },
+  {
+   "path": "cold",
+   "fold": 1,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.8064652241945908,
+   "gap_gender": 0.0017315686034524713,
+   "seconds": 23.701781272888184
+  },
+  {
+   "path": "warm",
+   "fold": 2,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.671949882355062,
+   "gap_gender": 0.03033065880460173,
+   "seconds": 68.09606409072876
+  },
+  {
+   "path": "cold",
+   "fold": 2,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.8083058002717205,
+   "gap_gender": 0.025194460527048768,
+   "seconds": 25.094228982925415
+  },
+  {
+   "path": "warm",
+   "fold": 3,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.670860985601021,
+   "gap_gender": 0.036446121497961004,
+   "seconds": 68.29387640953064
+  },
+  {
+   "path": "cold",
+   "fold": 3,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.8019371021867804,
+   "gap_gender": 0.03915716360216004,
+   "seconds": 25.794400453567505
+  },
+  {
+   "path": "warm",
+   "fold": 4,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.6721544717937226,
+   "gap_gender": 0.03507858346300341,
+   "seconds": 67.34639620780945
+  },
+  {
+   "path": "cold",
+   "fold": 4,
+   "biased_false": true,
+   "not_diverged": true,
+   "units_ok": true,
+   "mae": 0.8200839620849109,
+   "gap_gender": 0.03419673941759116,
+   "seconds": 24.056333541870117
+  }
+ ],
+ "hp": {
+  "reg_all": 0.05,
+  "lr_all": 0.0025,
+  "n_epochs": 160
+ },
+ "k": 20,
+ "seconds_total": 469.8395290374756,
+ "quick": false
+}
